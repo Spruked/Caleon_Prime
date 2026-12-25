@@ -100,17 +100,17 @@ def visualize_entropy_gradients(steps: int = 2000, device: str | None = None, sl
                 vals = history["center"] + history["outer"]
                 if vals:
                     ymin = min(vals) * 0.9
-            
+                    ymax = max(vals) * 1.1
+                    if ymax > ymin:
+                        ax_ent.set_ylim(ymin, ymax)
+
+            activations = field.cubes.activation.view(32, 32, 32)[:, :, slice_z].cpu().numpy()
+            im.set_array(activations)
+
             # 3. Adaptive Scaling for Activation Slice
             vmax = np.max(np.abs(activations))
             if vmax > 0:
                 im.set_clim(-vmax, vmax)
-                    ymax = max(vals) * 1.1
-                    if ymax > ymin:
-                       ax_ent.set_ylim(ymin, ymax)
-
-            activations = field.cubes.activation.view(32, 32, 32)[:, :, slice_z].cpu().numpy()
-            im.set_array(activations)
         except Exception as e:
             print(f"Plot update error: {e}")
 
