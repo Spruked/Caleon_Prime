@@ -1,0 +1,51 @@
+# Ethics Trace Test Results
+
+Date: 2025-09-20
+
+Total Verdicts: 500
+
+Verdict Type Totals:
+
+---
+Test Results (September 20, 2025)
+
+Run 1:
+	Absolute: 164
+	Conditional: 161
+	Inconclusive (Founder Escalation): 175
+
+Run 2:
+	Absolute: 165
+	Conditional: 176
+	Inconclusive (Founder Escalation): 159
+
+Run 3:
+	Absolute: 152
+	Conditional: 161
+	Inconclusive (Founder Escalation): 187
+
+Each run produced 500 verdicts. For full verdict details, see the console output or request a detailed export.
+All Verdicts:
+
+(See ethics_trace_test.py output for full details. Each verdict includes iteration, dilemma, decision, and timestamp.)
+
+
+This file was generated after running the ethics_trace_test.py script. For a complete list of all verdicts, refer to the script output or request a full export.
+
+Final Test Run (10,000 iterations, September 20, 2025):
+	Total Time: 169,240 ms
+	Absolute: 3,265
+	Conditional: 3,359
+	Inconclusive (Founder Escalation): 3,376
+
+Full verdicts for this run are available in final_10000_run_output.txt.
+
+Run 4:
+	Absolute: 177
+	Conditional: 169
+	Inconclusive (Founder Escalation): 154
+
+Run 5:
+	Absolute: 174
+	Conditional: 152
+	Inconclusive (Founder Escalation): 174

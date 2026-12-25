@@ -1,0 +1,321 @@
+{
+  "$schema": "https://schemas.telemetry.org/core/v2.0.0",
+  "system_info": {
+    "module": "EchoStack",
+    "version": "1.0.0",
+    "build_id": "2025-10-25-001",
+    "environment": "development",
+    "hostname": "echostack_module",
+    "instance_id": "echo-001",
+    "start_time": "2025-10-25T15:00:00Z",
+    "status": "active",
+    "health_score": 0.98
+  },
+  "runtime_metrics": {
+    "uptime_seconds": 1080,
+    "uptime_formatted": "00:18:00",
+    "last_ping": "2025-10-25T15:18:00Z",
+    "last_health_check": "2025-10-25T15:18:00Z",
+    "cycles_completed": 41,
+    "cycles_per_second": 0.038,
+    "average_cycle_time_ms": 12.5,
+    "peak_cycles_per_minute": 45,
+    "total_processing_time_ms": 512.5
+  },
+  "connection_metrics": {
+    "total_connections": 3,
+    "active_connections": 2,
+    "connection_success_rate": 1.0,
+    "average_connection_duration_ms": 180000,
+    "connection_failures": 0,
+    "last_connection_attempt": "2025-10-25T15:17:45Z",
+    "connection_types": {
+      "vault_loaders": 1,
+      "harmonizers": 0,
+      "trace_loggers": 1,
+      "external_clients": 1
+    }
+  },
+  "performance_indicators": {
+    "cpu_usage_percent": 15.2,
+    "memory_usage_mb": 45.8,
+    "memory_usage_percent": 23.1,
+    "disk_usage_mb": 125.3,
+    "network_io_kb_per_sec": 2.4,
+    "response_time_p50_ms": 8.5,
+    "response_time_p95_ms": 15.2,
+    "response_time_p99_ms": 22.1,
+    "throughput_requests_per_sec": 0.8,
+    "error_rate_percent": 0.0
+  },
+  "vault_telemetry": {
+    "total_vaults_loaded": 7,
+    "active_vaults": 6,
+    "vault_protocol": "ICS-V2-2025-10-18",
+    "vault_health_scores": {
+      "seed_hume": 1.0,
+      "seed_spinoza": 1.0,
+      "seed_taleb": 1.0,
+      "seed_nonmonotonic": 1.0,
+      "seed_ockhams_filter": 1.0,
+      "seed_proverbs": 1.0,
+      "seed_aposteriori": 1.0
+    },
+    "vault_access_counts": {
+      "seed_hume": 12,
+      "seed_spinoza": 8,
+      "seed_taleb": 6,
+      "seed_nonmonotonic": 5,
+      "seed_ockhams_filter": 4,
+      "seed_proverbs": 3,
+      "seed_aposteriori": 3
+    },
+    "last_vault_sync": "2025-10-25T15:15:00Z"
+  },
+  "reasoning_telemetry": {
+    "total_echoes": 41,
+    "successful_reasoning_cycles": 41,
+    "failed_reasoning_cycles": 0,
+    "reasoning_types_used": {
+      "skeptical_empiricism": 12,
+      "rationalist_metaphysics": 8,
+      "antifragile_risk_management": 6,
+      "nonmonotonic_logic": 5,
+      "parsimonious_logic": 4,
+      "moral_wisdom": 3,
+      "a_posteriori": 3
+    },
+    "average_reasoning_depth": 2.3,
+    "max_reasoning_depth": 4,
+    "reflex_tiers_used": {
+      "tier_1": 15,
+      "tier_2": 18,
+      "tier_3": 8
+    },
+    "last_trace_summary": {
+      "timestamp": "2025-10-25T15:17:58Z",
+      "principle": "Simplest Sufficient Cause",
+      "reasoning_type": "a_priori",
+      "reflex_tier": 2,
+      "confidence_score": 0.92,
+      "processing_time_ms": 8.5
+    }
+  },
+  "error_tracking": {
+    "total_errors": 0,
+    "errors_by_severity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "info": 0
+    },
+    "errors_by_category": {
+      "vault_loading": 0,
+      "reasoning_failure": 0,
+      "connection_error": 0,
+      "resource_exhaustion": 0,
+      "configuration_error": 0,
+      "external_dependency": 0
+    },
+    "recent_errors": [],
+    "error_recovery_rate": 1.0,
+    "last_error_timestamp": null,
+    "error_trends": {
+      "daily_error_rate": 0.0,
+      "weekly_error_rate": 0.0,
+      "error_resolution_time_avg_ms": 0
+    }
+  },
+  "security_metrics": {
+    "authentication_attempts": 3,
+    "successful_authentications": 3,
+    "failed_authentications": 0,
+    "active_sessions": 2,
+    "session_average_duration_ms": 540000,
+    "access_control_violations": 0,
+    "data_encryption_status": "enabled",
+    "last_security_scan": "2025-10-25T15:00:00Z",
+    "security_score": 1.0
+  },
+  "resource_monitoring": {
+    "memory_stats": {
+      "heap_used_mb": 35.2,
+      "heap_total_mb": 64.0,
+      "external_mb": 10.6,
+      "rss_mb": 45.8,
+      "gc_collections": 12,
+      "gc_pause_time_ms": 2.1
+    },
+    "cpu_stats": {
+      "usage_percent": 15.2,
+      "user_time_percent": 12.1,
+      "system_time_percent": 3.1,
+      "idle_time_percent": 84.8,
+      "load_average_1m": 0.15,
+      "load_average_5m": 0.12,
+      "load_average_15m": 0.08
+    },
+    "disk_stats": {
+      "total_space_mb": 512000,
+      "used_space_mb": 125.3,
+      "available_space_mb": 511874.7,
+      "usage_percent": 0.02,
+      "read_ops_per_sec": 0.5,
+      "write_ops_per_sec": 1.2,
+      "read_kb_per_sec": 8.5,
+      "write_kb_per_sec": 15.3
+    },
+    "network_stats": {
+      "bytes_received_per_sec": 1024,
+      "bytes_sent_per_sec": 512,
+      "packets_received_per_sec": 8,
+      "packets_sent_per_sec": 4,
+      "connections_active": 2,
+      "connections_passive": 1,
+      "tcp_retransmits": 0
+    }
+  },
+  "harmonizer_metrics": {
+    "enabled": false,
+    "last_harmonized": null,
+    "harmonization_attempts": 0,
+    "successful_harmonizations": 0,
+    "failed_harmonizations": 0,
+    "average_harmonization_time_ms": 0,
+    "harmonizer_health_score": 0.0,
+    "pending_harmonizations": 0
+  },
+  "logging_telemetry": {
+    "trace_log_path": "logs/echostack_trace.log",
+    "total_log_entries": 41,
+    "log_levels_used": {
+      "DEBUG": 15,
+      "INFO": 20,
+      "WARN": 5,
+      "ERROR": 1,
+      "CRITICAL": 0
+    },
+    "log_volume_kb": 2.4,
+    "logs_per_minute": 2.3,
+    "last_log_rotation": "2025-10-25T15:00:00Z",
+    "log_compression_ratio": 0.85
+  },
+  "alerts_and_thresholds": {
+    "active_alerts": [],
+    "thresholds": {
+      "cpu_usage_critical": 90,
+      "memory_usage_critical": 85,
+      "disk_usage_critical": 95,
+      "error_rate_critical": 5.0,
+      "response_time_critical_ms": 1000,
+      "connection_failure_rate_critical": 0.1
+    },
+    "alert_history": [],
+    "suppressed_alerts": [],
+    "alert_acknowledgment_required": false
+  },
+  "historical_data": {
+    "hourly_snapshots": [
+      {
+        "timestamp": "2025-10-25T14:00:00Z",
+        "cycles": 20,
+        "errors": 0,
+        "avg_response_time_ms": 11.2
+      },
+      {
+        "timestamp": "2025-10-25T15:00:00Z",
+        "cycles": 21,
+        "errors": 0,
+        "avg_response_time_ms": 13.8
+      }
+    ],
+    "daily_aggregates": {
+      "total_cycles": 41,
+      "total_errors": 0,
+      "avg_response_time_ms": 12.5,
+      "uptime_percent": 100.0,
+      "peak_cpu_usage": 18.5,
+      "peak_memory_usage": 48.2
+    },
+    "trend_analysis": {
+      "cycle_growth_rate": 0.05,
+      "error_trend": "stable",
+      "performance_trend": "stable",
+      "resource_trend": "stable"
+    }
+  },
+  "integration_health": {
+    "external_services": {
+      "vault_repository": {
+        "status": "healthy",
+        "last_check": "2025-10-25T15:18:00Z",
+        "response_time_ms": 45,
+        "uptime_percent": 100.0
+      },
+      "telemetry_backend": {
+        "status": "healthy",
+        "last_check": "2025-10-25T15:18:00Z",
+        "response_time_ms": 12,
+        "uptime_percent": 100.0
+      }
+    },
+    "internal_modules": {
+      "echo_core": {
+        "status": "healthy",
+        "version": "1.0.0",
+        "last_restart": "2025-10-25T15:00:00Z"
+      },
+      "vault_loader": {
+        "status": "healthy",
+        "version": "1.0.0",
+        "vaults_loaded": 7
+      },
+      "trace_logger": {
+        "status": "healthy",
+        "version": "1.0.0",
+        "logs_processed": 41
+      },
+      "harmonizer_cb": {
+        "status": "disabled",
+        "version": "1.0.0",
+        "last_activity": null
+      }
+    },
+    "data_integrity": {
+      "checksum_validation": true,
+      "data_consistency_score": 1.0,
+      "backup_status": "current",
+      "last_backup": "2025-10-25T15:00:00Z"
+    }
+  },
+  "performance_benchmarks": {
+    "baseline_metrics": {
+      "expected_cycles_per_second": 1.0,
+      "expected_response_time_ms": 10.0,
+      "expected_error_rate": 0.01,
+      "expected_uptime_percent": 99.9
+    },
+    "current_performance_score": 0.95,
+    "performance_categories": {
+      "speed": 0.92,
+      "reliability": 1.0,
+      "efficiency": 0.94,
+      "scalability": 0.98
+    },
+    "benchmark_comparisons": {
+      "vs_baseline": 0.95,
+      "vs_last_week": 1.02,
+      "vs_last_month": 1.08
+    }
+  },
+  "metadata": {
+    "telemetry_version": "2.0.0",
+    "collection_interval_seconds": 60,
+    "retention_days": 30,
+    "export_formats": ["json", "csv", "prometheus"],
+    "last_updated": "2025-10-25T15:18:00Z",
+    "next_scheduled_update": "2025-10-25T15:19:00Z",
+    "data_quality_score": 0.98
+  }
+}

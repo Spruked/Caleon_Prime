@@ -1,0 +1,126 @@
+{
+  "vault_name": "SeedVault_Apriori",
+  "core_concepts": [
+    {
+      "term": "A Priori Reasoning",
+      "definition": "Knowledge or justification independent of experience; derived from pure reason.",
+      "lineage": "SEED-EPI-001",
+      "origin": "Immanuel Kant",
+      "period": "18th Century",
+      "source": "Critique of Pure Reason",
+      "applications": [
+        "Deductive Reasoning",
+        "Ethical Absolutes",
+        "Mathematical Truths",
+        "Symbolic Inference"
+      ],
+      "reflex_tier": "Tier 1 \u2014 Foundational Logic",
+      "founder_signature": "Bryan",
+      "timestamp": "2025-08-22T17:45:00-05:00",
+      "commentary": {
+        "why_apriori": "Defined directly by Kant: knowledge justified independently of experience. Examples: \u201cAll bachelors are unmarried,\u201d or \u201c2 + 2 = 4.\u201d",
+        "core_traits": [
+          "Pure logic",
+          "Universal application",
+          "No empirical dependency"
+        ]
+      }
+    },
+    {
+      "term": "Synthetic A Priori",
+      "definition": "Statements that are necessarily true and informative, yet known independent of experience.",
+      "lineage": "SEED-EPI-002",
+      "origin": "Immanuel Kant",
+      "period": "18th Century",
+      "source": "Critique of Pure Reason",
+      "applications": [
+        "Space-Time Frameworks",
+        "Scientific Law Foundations",
+        "Logic-Based Ethics"
+      ],
+      "reflex_tier": "Tier 1 \u2014 Foundational Logic",
+      "founder_signature": "Bryan",
+      "timestamp": "2025-09-20T05:05:47.421080",
+      "commentary": {
+        "why_apriori": "A special class Kant introduced: statements that are informative (synthetic) yet a priori. Example: \u201cThe shortest distance between two points is a straight line.\u201d",
+        "core_traits": [
+          "Known independently of experience",
+          "Yet expands knowledge (not definitional)",
+          "Basis for physics, space-time, math"
+        ]
+      }
+    },
+    {
+      "term": "Categorical Imperative",
+      "definition": "Moral principle stating one should act only according to that maxim which can be universally willed.",
+      "lineage": "SEED-EPI-003",
+      "origin": "Immanuel Kant",
+      "period": "18th Century",
+      "source": "Groundwork for the Metaphysics of Morals",
+      "applications": [
+        "Moral Reasoning",
+        "Universal Law Formulation",
+        "AI Ethical Directives"
+      ],
+      "reflex_tier": "Tier 2 \u2014 Ethical Logic",
+      "founder_signature": "Bryan",
+      "timestamp": "2025-09-20T05:05:47.421091",
+      "commentary": {
+        "why_apriori": "Kant's moral law is not based on outcomes (experience), but on universalizable logic: \u201cAct only on maxims you can will to become universal laws.\u201d",
+        "core_traits": [
+          "Morality derived from rational consistency",
+          "No experiential data needed",
+          "Universal form of moral obligation"
+        ]
+      }
+    },
+    {
+      "term": "Non-Empirical Structure",
+      "definition": "Framework of understanding based on form and logic, not sensory input.",
+      "lineage": "SEED-EPI-004",
+      "origin": "Logical Constructivism",
+      "period": "20th Century",
+      "source": "Philosophy of Logic",
+      "applications": [
+        "Mathematical Proofs",
+        "Formal Systems",
+        "Cognitive Architectures"
+      ],
+      "reflex_tier": "Tier 1 \u2014 Foundational Logic",
+      "founder_signature": "Bryan",
+      "timestamp": "2025-09-20T05:05:47.421094",
+      "commentary": {
+        "why_apriori": "Refers to logical systems like formal mathematics or proof structures. These can be derived entirely from symbolic rules and axioms.",
+        "core_traits": [
+          "Reason-based frameworks",
+          "Valid without sensory input",
+          "Models for logic, math, AI cognition"
+        ]
+      }
+    },
+    {
+      "term": "Pure Intuition",
+      "definition": "Perception of space and time as necessary conditions for experience, independent of objects.",
+      "lineage": "SEED-EPI-005",
+      "origin": "Immanuel Kant",
+      "period": "18th Century",
+      "source": "Transcendental Aesthetic",
+      "applications": [
+        "Temporal Sequencing",
+        "Spatial Modeling",
+        "Sensor Fusion in AI"
+      ],
+      "reflex_tier": "Tier 1 \u2014 Foundational Logic",
+      "founder_signature": "Bryan",
+      "timestamp": "2025-09-20T05:05:47.421097",
+      "commentary": {
+        "why_apriori": "Kant says space and time are not learned, but the forms through which we experience anything \u2014 known before experience.",
+        "core_traits": [
+          "Structures that shape experience",
+          "Built into the mind",
+          "Prerequisites for knowledge"
+        ]
+      }
+    }
+  ]
+}

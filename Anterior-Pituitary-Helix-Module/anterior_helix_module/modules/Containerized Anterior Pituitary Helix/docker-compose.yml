@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  anterior-helix:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: anterior_helix_module
+    command: ["python", "main.py"]
+    volumes:
+      - .:/app
+    working_dir: /app
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

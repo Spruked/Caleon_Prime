@@ -1,0 +1,80 @@
+{
+  "vault_id": "ETH-009",
+  "module_name": "Hedonic Calculus",
+  "glyph_tag": "⚖️ Glyph:Hedona",
+  "description": "A utilitarian framework developed by Jeremy Bentham to evaluate the moral value of actions based on their pleasure and pain outcomes.",
+  "origin": {
+    "philosopher": "Jeremy Bentham",
+    "period": "1748–1832",
+    "source": "Felicific Calculus",
+    "reference_links": [
+      "https://en.wikipedia.org/wiki/Felicific_calculus",
+      "https://www.utilitarianism.com/jeremy-bentham/index.html"
+    ]
+  },
+  "factors": [
+    {
+      "name": "Intensity",
+      "definition": "The strength or power of the feeling of pleasure or pain."
+    },
+    {
+      "name": "Duration",
+      "definition": "How long the pleasure or pain will last."
+    },
+    {
+      "name": "Certainty",
+      "definition": "How likely it is that the action will result in pleasure or pain."
+    },
+    {
+      "name": "Propinquity",
+      "definition": "How immediate or distant the pleasure or pain is in time."
+    },
+    {
+      "name": "Fecundity",
+      "definition": "The probability that an action will produce further sensations of the same kind."
+    },
+    {
+      "name": "Purity",
+      "definition": "The chance that an action will not be followed by sensations of the opposite kind."
+    },
+    {
+      "name": "Extent",
+      "definition": "How many people are affected by the action."
+    }
+  ],
+  "calculus_steps": [
+    {
+      "step": 1,
+      "title": "Identify Actions",
+      "description": "Consider all possible courses of action."
+    },
+    {
+      "step": 2,
+      "title": "Evaluate Consequences",
+      "description": "Analyze the pleasure and pain each action will cause for all individuals involved."
+    },
+    {
+      "step": 3,
+      "title": "Apply the Calculus",
+      "description": "Use the seven factors to evaluate the value of pleasure and pain for each person."
+    },
+    {
+      "step": 4,
+      "title": "Sum Utilities",
+      "description": "Sum total pleasure and subtract total pain to get a utility score."
+    },
+    {
+      "step": 5,
+      "title": "Choose the Best Action",
+      "description": "Select the action with the highest positive utility score."
+    }
+  ],
+  "purpose": "To provide a quantitative method for determining the most beneficial action in any situation, aiming to increase overall happiness or utility.",
+  "metadata": {
+    "founder_signature": "Bryan",
+    "timestamp": "2025-08-22T17:27:00-05:00",
+    "lineage_id": "Caleon-ETH-009-Hedona",
+    "indoctrination_free": true,
+    "audit_ready": true
+  }
+}

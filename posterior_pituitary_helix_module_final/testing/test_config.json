@@ -1,0 +1,15 @@
+{
+  "test_data": {
+    "version": "1.0",
+    "features": ["authentication", "data_processing", "reporting"],
+    "config": {
+      "max_users": 100,
+      "timeout": 30,
+      "debug": false
+    }
+  },
+  "endpoints": [
+    {"path": "/api/users", "method": "GET"},
+    {"path": "/api/data", "method": "POST"}
+  ]
+}

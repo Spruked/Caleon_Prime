@@ -1,0 +1,46 @@
+{
+  "vault_name": "SeedVault_A_Priori",
+  "category": "reasoning",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "generated": "2025-10-21T12:00:00Z",
+  "principles": [
+    {
+      "id": "non_contradiction",
+      "label": "Principle of Non-Contradiction",
+      "rule": "A statement cannot be both true and false at the same time and in the same respect.",
+      "symbolic_form": "¬(P ∧ ¬P)",
+      "type": "logical",
+      "immutable": true
+    },
+    {
+      "id": "sufficient_reason",
+      "label": "Principle of Sufficient Reason",
+      "rule": "Every effect or fact must have a sufficient cause, reason, or ground explaining why it exists rather than not.",
+      "symbolic_form": "∀E → ∃R(E⇐R)",
+      "type": "causal",
+      "immutable": true
+    },
+    {
+      "id": "identity_preservation",
+      "label": "Principle of Identity",
+      "rule": "An entity is identical to itself; its properties remain consistent across references.",
+      "symbolic_form": "A = A",
+      "type": "structural",
+      "immutable": true
+    },
+    {
+      "id": "causal_consistency",
+      "label": "Principle of Causal Consistency",
+      "rule": "Causal relationships must preserve temporal and logical order — causes precede effects.",
+      "symbolic_form": "Cause(t₁) → Effect(t₂), where t₁ < t₂",
+      "type": "temporal",
+      "immutable": true
+    }
+  ],
+  "access_control": {
+    "mutable": false,
+    "editor": "Bryan A. Spruk",
+    "hash": "sha256:placeholder_hash"
+  }
+}

@@ -1,0 +1,4 @@
+# requirements.txt for synaptic_reasonator
+jsonschema
+fastapi
+uvicorn

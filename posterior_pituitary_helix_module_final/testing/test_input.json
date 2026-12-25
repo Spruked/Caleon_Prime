@@ -1,0 +1,288 @@
+{
+  "test_scenario": "Basic System Functionality Test",
+  "description": "Test input data for validating the posterior pituitary helix system basic operations",
+  "test_version": "1.0",
+  "created_date": "2025-09-20",
+  
+  "system_initialization": {
+    "initial_activation": 0.15,
+    "decay_constant": 0.92,
+    "sensitivity": 1.2,
+    "expected_initial_state": {
+      "activation_level_range": [0.14, 0.16],
+      "vasopressin_concentration": 50.0,
+      "oxytocin_concentration": 30.0,
+      "spiral_tension_range": [0.0, 0.1]
+    }
+  },
+  
+  "stimulus_test_cases": [
+    {
+      "test_id": "ST001",
+      "name": "Low Osmotic Stimulus",
+      "stimulus": {
+        "strength": 0.3,
+        "type": "osmotic"
+      },
+      "expected_response": {
+        "activation_increase": true,
+        "min_activation_after": 0.2,
+        "max_activation_after": 0.6,
+        "spiral_tension_increase": true
+      }
+    },
+    {
+      "test_id": "ST002", 
+      "name": "High Neural Stimulus",
+      "stimulus": {
+        "strength": 0.8,
+        "type": "neural"
+      },
+      "expected_response": {
+        "activation_increase": true,
+        "min_activation_after": 0.7,
+        "max_activation_after": 1.0,
+        "significant_release": true
+      }
+    },
+    {
+      "test_id": "ST003",
+      "name": "Moderate Hormonal Stimulus", 
+      "stimulus": {
+        "strength": 0.5,
+        "type": "hormonal"
+      },
+      "expected_response": {
+        "activation_increase": true,
+        "dampened_response": true,
+        "multiplier_applied": 0.8
+      }
+    }
+  ],
+  
+  "simulation_test_cases": [
+    {
+      "test_id": "SIM001",
+      "name": "Short Term Dynamics",
+      "parameters": {
+        "steps": 50,
+        "include_stimuli": false
+      },
+      "expected_behavior": {
+        "activation_decay": true,
+        "oscillations_present": true,
+        "system_stability": true,
+        "final_activation_below": 0.1
+      }
+    },
+    {
+      "test_id": "SIM002",
+      "name": "Extended Simulation",
+      "parameters": {
+        "steps": 200,
+        "include_stimuli": true
+      },
+      "expected_behavior": {
+        "dynamic_response": true,
+        "hormone_depletion_possible": true,
+        "recovery_mechanisms_active": true
+      }
+    }
+  ],
+  
+  "hormone_release_tests": [
+    {
+      "test_id": "HR001",
+      "name": "Brief Release",
+      "parameters": {
+        "duration": 0.5
+      },
+      "initial_conditions": {
+        "activation_level": 0.6,
+        "vasopressin_concentration": 60.0,
+        "oxytocin_concentration": 40.0
+      },
+      "expected_results": {
+        "vasopressin_released_min": 0.1,
+        "vasopressin_released_max": 2.0,
+        "oxytocin_released_min": 0.05,
+        "oxytocin_released_max": 1.5,
+        "concentrations_decreased": true
+      }
+    },
+    {
+      "test_id": "HR002",
+      "name": "Extended Release",
+      "parameters": {
+        "duration": 3.0
+      },
+      "initial_conditions": {
+        "activation_level": 0.8,
+        "vasopressin_concentration": 80.0,
+        "oxytocin_concentration": 50.0
+      },
+      "expected_results": {
+        "significant_depletion": true,
+        "proportional_release": true,
+        "min_remaining_percentage": 0.7
+      }
+    }
+  ],
+  
+  "principle_validation_tests": [
+    {
+      "test_id": "PV001",
+      "name": "Homeostatic Regulation",
+      "test_conditions": {
+        "target_range": [0.4, 0.6],
+        "initial_values": [0.2, 0.8, 0.5]
+      },
+      "expected_corrections": {
+        "below_target_increase": true,
+        "above_target_decrease": true,
+        "within_target_minimal_change": true
+      }
+    },
+    {
+      "test_id": "PV002",
+      "name": "Feedback Mechanisms",
+      "test_conditions": {
+        "stimulus_strength": 0.6,
+        "feedback_types": ["negative", "positive"]
+      },
+      "expected_behavior": {
+        "negative_feedback_reduces_response": true,
+        "positive_feedback_amplifies_response": true,
+        "response_bounded": true
+      }
+    }
+  ],
+  
+  "edge_case_tests": [
+    {
+      "test_id": "EC001",
+      "name": "Maximum Stimulus",
+      "conditions": {
+        "stimulus_strength": 1.0,
+        "stimulus_type": "osmotic"
+      },
+      "expected_handling": {
+        "no_overflow": true,
+        "activation_capped_at_1": true,
+        "system_remains_stable": true
+      }
+    },
+    {
+      "test_id": "EC002",
+      "name": "Zero Stimulus",
+      "conditions": {
+        "stimulus_strength": 0.0,
+        "stimulus_type": "neural"
+      },
+      "expected_handling": {
+        "no_activation_change": true,
+        "system_continues_decay": true,
+        "no_errors": true
+      }
+    },
+    {
+      "test_id": "EC003",
+      "name": "Hormone Depletion",
+      "conditions": {
+        "initial_concentrations": {
+          "vasopressin": 1.0,
+          "oxytocin": 0.5
+        },
+        "release_duration": 5.0,
+        "high_activation": 0.9
+      },
+      "expected_handling": {
+        "concentrations_not_negative": true,
+        "emergency_protocols_triggered": true,
+        "system_recovery_initiated": true
+      }
+    }
+  ],
+  
+  "performance_benchmarks": [
+    {
+      "test_id": "PB001",
+      "name": "Single Step Performance",
+      "parameters": {
+        "operations": ["stimulate", "update_state", "get_status"],
+        "iterations": 1000
+      },
+      "expected_performance": {
+        "max_time_per_operation_ms": 10,
+        "memory_usage_stable": true,
+        "no_memory_leaks": true
+      }
+    },
+    {
+      "test_id": "PB002",
+      "name": "Extended Simulation Performance", 
+      "parameters": {
+        "simulation_steps": 1000,
+        "repeated_runs": 10
+      },
+      "expected_performance": {
+        "total_time_under_seconds": 30,
+        "consistent_timing": true,
+        "linear_scaling": true
+      }
+    }
+  ],
+  
+  "integration_tests": [
+    {
+      "test_id": "IT001",
+      "name": "API Integration",
+      "test_endpoints": [
+        "/status",
+        "/stimulate", 
+        "/simulate",
+        "/release",
+        "/reset"
+      ],
+      "expected_responses": {
+        "status_codes_200": true,
+        "response_format_json": true,
+        "data_validation_passes": true
+      }
+    },
+    {
+      "test_id": "IT002",
+      "name": "CLI Integration",
+      "test_commands": [
+        "status",
+        "stimulate 0.5 osmotic",
+        "simulate 50",
+        "reset"
+      ],
+      "expected_behavior": {
+        "commands_execute": true,
+        "output_formatted": true,
+        "no_crashes": true
+      }
+    }
+  ],
+  
+  "validation_criteria": {
+    "functional_requirements": {
+      "stimulus_response": "System must respond appropriately to all stimulus types",
+      "hormone_release": "Hormone release must be proportional to activation",
+      "state_persistence": "System state must be maintained between operations",
+      "boundary_conditions": "All values must remain within defined constraints"
+    },
+    "performance_requirements": {
+      "response_time": "API responses under 100ms for basic operations",
+      "simulation_speed": "1000 steps completed in under 10 seconds",
+      "memory_usage": "Memory usage remains stable over extended operations"
+    },
+    "reliability_requirements": {
+      "error_handling": "Graceful handling of invalid inputs",
+      "recovery": "System recovery from error states",
+      "consistency": "Consistent behavior across multiple runs"
+    }
+  }
+}

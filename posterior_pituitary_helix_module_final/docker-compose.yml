@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  posterior-helix:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./seed_vault:/app/seed_vault
+      - ./testing:/app/testing
+    environment:
+      - PYTHONPATH=/app
+    command: python api.py
+    depends_on:
+      - caleon-xtreme  # Assuming Caleon Xtreme main service
+    networks:
+      - caleon-network
+
+networks:
+  caleon-network:
+    external: true  # Assuming Caleon Xtreme defines this network

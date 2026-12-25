@@ -1,0 +1,33 @@
+{
+  "neural_layer": "Hedonic Reflex Layer",
+  "layer_id": "ETH-009-HRL",
+  "function": "Evaluates moral decisions by calculating net utility (pleasure minus pain) using Bentham’s seven-factor Hedonic Calculus.",
+  "tier": "Reflex Tier 3",
+  "integration": {
+    "scenario_bank_link": "SCEN-ETH-HRL",
+    "glyph_tag": "⚖️ Glyph:Hedona",
+    "reflex_trigger": {
+      "type": "Consequential Evaluation",
+      "thresholds": {
+        "extent": "≥ 3 individuals",
+        "intensity": "≥ 0.7",
+        "certainty": "≥ 0.6"
+      },
+      "escalation": "Founder Override if net utility < 0 and extent ≥ 10"
+    }
+  },
+  "audit_trail": {
+    "calculus_applied": true,
+    "utility_score_logged": true,
+    "purity_fecundity_ratio": "tracked",
+    "telemetry_guard_compliant": true
+  },
+  "symbolic_lineage": {
+    "origin": "Jeremy Bentham",
+    "period": "1748–1832",
+    "legacy_status": "Classical Utilitarian Anchor",
+    "founder_signature": "Bryan"
+  },
+  "status": "Active",
+  "timestamp": "2025-08-22T17:30:00-05:00"
+}

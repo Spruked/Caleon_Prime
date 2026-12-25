@@ -1,0 +1,13 @@
+{
+  "module_name": "posterior_pituitary_helix",
+  "logic_pool": [
+    "Lockean Experience",
+    "Nonmonotonic Logic",
+    "A Posteriori",
+    "Philosopher Randomizer",
+    "Gladwellian Intuition"
+  ],
+  "selection_method": "random_four_plus_one",  
+  "cycle_count": 5,
+  "allow_duplicates": false
+}

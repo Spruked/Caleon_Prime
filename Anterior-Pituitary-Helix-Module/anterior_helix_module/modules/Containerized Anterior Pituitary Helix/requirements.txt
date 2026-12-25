@@ -1,0 +1,7 @@
+# Python dependencies for the Anterior Pituitary Helix module
+# All imports in the codebase are from the standard library, so no third-party packages are strictly required.
+# If you plan to add features or use notebooks, you may add packages like numpy, pandas, or jupyter here.
+
+numpy
+pandas
+jupyter

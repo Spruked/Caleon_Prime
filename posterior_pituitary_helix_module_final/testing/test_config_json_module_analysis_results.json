@@ -1,0 +1,74 @@
+{
+  "analysis_metadata": {
+    "module_id": "test_config_json_module",
+    "target_file": "C:\\posterior_helix_module\\modules\\Containerized Posterior Pituitary Helix\\ModuleTemplate\\test_config.json",
+    "analysis_time": "2025-09-21 03:29:55",
+    "file_type": "json"
+  },
+  "verdicts": [
+    {
+      "cycle": 1,
+      "guide": "DataValidator",
+      "seeds": [
+        "structure_validation",
+        "data_integrity",
+        "schema_compliance",
+        "type_checking"
+      ],
+      "decision": "Valid_JSON",
+      "scenario": "json_parsing",
+      "timestamp": 1758443395323,
+      "module_id": "test_config_json_module",
+      "glyph": "auto_analysis",
+      "file_analyzed": "C:\\posterior_helix_module\\modules\\Containerized Posterior Pituitary Helix\\ModuleTemplate\\test_config.json"
+    },
+    {
+      "cycle": 2,
+      "guide": "StructureAnalyzer",
+      "seeds": [
+        "structure_validation",
+        "data_integrity",
+        "schema_compliance",
+        "type_checking"
+      ],
+      "decision": "Analysis_Complete",
+      "scenario": "structure_validation",
+      "timestamp": 1758443395323,
+      "module_id": "test_config_json_module",
+      "glyph": "auto_analysis",
+      "file_analyzed": "C:\\posterior_helix_module\\modules\\Containerized Posterior Pituitary Helix\\ModuleTemplate\\test_config.json"
+    },
+    {
+      "cycle": 3,
+      "guide": "SchemaInspector",
+      "seeds": [
+        "structure_validation",
+        "data_integrity",
+        "schema_compliance",
+        "type_checking"
+      ],
+      "decision": "Analysis_Complete",
+      "scenario": "data_type_analysis",
+      "timestamp": 1758443395323,
+      "module_id": "test_config_json_module",
+      "glyph": "auto_analysis",
+      "file_analyzed": "C:\\posterior_helix_module\\modules\\Containerized Posterior Pituitary Helix\\ModuleTemplate\\test_config.json"
+    }
+  ],
+  "file_analysis": {
+    "structure": "dict",
+    "keys": [
+      "test_data",
+      "endpoints"
+    ],
+    "size": 2,
+    "depth": 3,
+    "data_types": [
+      "int",
+      "list",
+      "dict",
+      "bool",
+      "str"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "decisions": [
+    {
+      "id": "e93d494a",
+      "timestamp": "2025-10-21T19:05:20.046117",
+      "pattern": {
+        "desire": 0.8,
+        "danger": 0.2,
+        "curiosity": 0.6,
+        "certainty": 0.3
+      },
+      "executed_actions": [
+        "seek_pleasure"
+      ],
+      "suppressed_actions": [],
+      "outcome_score": 1.0,
+      "input_keys": [
+        "desire",
+        "danger",
+        "curiosity",
+        "certainty"
+      ]
+    }
+  ],
+  "patterns": [],
+  "loaded_at": "2025-10-21T19:05:19.977777"
+}

@@ -1,0 +1,53 @@
+Folder PATH listing for volume SSDDrive Win19 64
+Volume serial number is 2A00-D9FE
+C:.
+³   api.py
+³   core_principles.py
+³   main.py
+³   posterior_pituitary_config.json
+³   posterior_pituitary_helix.py
+³   requirements.txt
+³   seed_vault.json
+³   tree.txt
+³   
+ÃÄÄÄseed_vault
+³   ³   helix_reflection_vault.py
+³   ³   logic_assignments.md
+³   ³   seed_vault.py
+³   ³   seed_vault_monitor.py
+³   ³   vault_navigator.py
+³   ³   
+³   ÀÄÄÄseeds
+³           anterior_reflection_vault.json
+³           a_posteriori.json
+³           build_seed_vault.py
+³           ETH-009-HRL.json
+³           seed.apriori.json
+³           seed_apriori.json
+³           seed_gladwell.json
+³           seed_hedonic_calculus.json
+³           seed_hume.json
+³           seed_kant.json
+³           seed_locke.json
+³           seed_monotonic.json
+³           seed_nonmonotonic.json
+³           seed_ockhams_filter.json
+³           seed_proverbs.json
+³           seed_spinoza.json
+³           seed_taleb.json
+³           
+ÀÄÄÄtesting
+        container_interface.py
+        ethics_trace_test.py
+        final_10000_run_output.txt
+        helix_500_iteration_results.txt
+        posterior_helix_250_test_results.json
+        results_CPH.txt
+        revised_testing_CPH.txt
+        test_config.json
+        test_config_json_module.py
+        test_config_json_module_analysis_results.json
+        test_input.json
+        test_input_CPH.json
+        test_registry.py
+        

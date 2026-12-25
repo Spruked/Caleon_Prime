@@ -1,0 +1,85 @@
+version: '3.8'
+
+services:
+  init-seed-vault:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: python scripts/init_seed_vault.py
+    env_file:
+      - .env
+    volumes:
+      - seed_vault:/app/seed_vault_json
+    networks:
+      - gyro-network
+    profiles:
+      - init
+    labels:
+      - "com.gyro-harmonizer.service=init"
+      - "com.gyro-harmonizer.version=1.0.0"
+
+  gyro-harmonizer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+    ports:
+      - "${API_PORT:-5000}:5000"
+    env_file:
+      - .env
+    environment:
+      - PYTHONPATH=/app
+      - PYTHONUNBUFFERED=1
+      - API_PORT=${API_PORT:-5000}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+    volumes:
+      # Mount logs directory for persistence
+      - logs:/app/logs
+      # Mount generated gyro directory
+      - generated_gyro:/app/generated_gyro
+      # Mount config for easy modification
+      - ./gyro_config.json:/app/gyro_config.json:ro
+      # Mount seed vault for external management
+      - seed_vault:/app/seed_vault_json:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:5000/health')"]
+      interval: ${HEALTH_CHECK_INTERVAL:-30s}
+      timeout: ${HEALTH_CHECK_TIMEOUT:-10s}
+      retries: ${HEALTH_CHECK_RETRIES:-3}
+      start_period: ${HEALTH_CHECK_START_PERIOD:-40s}
+    networks:
+      - gyro-network
+    labels:
+      - "com.gyro-harmonizer.service=harmonizer"
+      - "com.gyro-harmonizer.version=1.0.0"
+
+  # Optional: Add a monitoring service
+  # monitoring:
+  #   image: prom/prometheus:latest
+  #   ports:
+  #     - "9090:9090"
+  #   volumes:
+  #     - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml
+  #   command:
+  #     - '--config.file=/etc/prometheus/prometheus.yml'
+  #     - '--storage.tsdb.path=/prometheus'
+  #     - '--web.console.libraries=/etc/prometheus/console_libraries'
+  #     - '--web.console.templates=/etc/prometheus/consoles'
+  #     - '--storage.tsdb.retention.time=200h'
+  #     - '--web.enable-lifecycle'
+  #   networks:
+  #     - gyro-network
+
+networks:
+  gyro-network:
+    driver: bridge
+    name: gyro-harmonizer-network
+
+volumes:
+  logs:
+    name: gyro-harmonizer-logs
+  generated_gyro:
+    name: gyro-harmonizer-generated
+  seed_vault:
+    name: gyro-harmonizer-seed-vault

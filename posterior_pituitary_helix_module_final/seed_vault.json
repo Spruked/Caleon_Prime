@@ -1,0 +1,174 @@
+{
+  "system_name": "Posterior Pituitary Helix System",
+  "version": "1.0.0",
+  "description": "Seed vault containing initial system parameters and configuration data",
+  "created_date": "2025-09-20",
+  "
+": {
+    "initial_activation": 0.1,
+    "decay_constant": 0.95,
+    "sensitivity": 1.0,
+    "spiral_pitch": 3.4,
+    "helix_diameter": 12.0,
+    "turn_angle": 36.0
+  },
+  "initial_hormone_concentrations": {
+    "vasopressin": {
+      "concentration_ng_ml": 50.0,
+      "normal_range_min": 0.5,
+      "normal_range_max": 13.3,
+      "physiological_half_life_minutes": 10
+    },
+    "oxytocin": {
+      "concentration_ng_ml": 30.0,
+      "normal_range_min": 1.0,
+      "normal_range_max": 6.0,
+      "physiological_half_life_minutes": 3
+    }
+  },
+  "system_thresholds": {
+    "activation_threshold": 0.3,
+    "release_threshold": 0.5,
+    "saturation_threshold": 0.9,
+    "depletion_threshold": 0.1,
+    "emergency_threshold": 0.95,
+    "recovery_threshold": 0.2
+  },
+  "stimulus_response_parameters": {
+    "osmotic_multiplier": 1.2,
+    "neural_multiplier": 1.0,
+    "hormonal_multiplier": 0.8,
+    "max_stimulus_strength": 1.0,
+    "min_stimulus_strength": 0.0
+  },
+  "feedback_mechanisms": {
+    "negative_feedback": {
+      "sensitivity": 0.8,
+      "delay_steps": 3,
+      "activation_threshold": 0.6
+    },
+    "positive_feedback": {
+      "sensitivity": 1.2,
+      "delay_steps": 1,
+      "activation_threshold": 0.4
+    }
+  },
+  "oscillation_parameters": {
+    "base_frequency": 0.1,
+    "amplitude_decay": 0.98,
+    "phase_offset": 0.0,
+    "noise_level": 0.05
+  },
+  "constraints": {
+    "activation_bounds": {
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "spiral_tension_bounds": {
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "release_rate_bounds": {
+      "minimum": 0.0,
+      "maximum": 10.0
+    }
+  },
+  "environmental_factors": {
+    "temperature_celsius": 37.0,
+    "ph_level": 7.4,
+    "osmolality_mosm_kg": 280,
+    "pressure_mmhg": 120
+  },
+  "simulation_defaults": {
+    "default_steps": 100,
+    "max_steps": 1000,
+    "time_step_size": 1.0,
+    "convergence_tolerance": 1e-6
+  },
+  "api_configuration": {
+    "host": "0.0.0.0",
+    "port": 8000,
+    "debug_mode": false,
+    "cors_enabled": true,
+    "rate_limiting": {
+      "requests_per_minute": 100,
+      "burst_size": 20
+    }
+  },
+  "logging_configuration": {
+    "log_level": "INFO",
+    "log_file": "helix_system.log",
+    "max_file_size_mb": 10,
+    "backup_count": 5,
+    "include_timestamps": true
+  },
+  "emergency_protocols": {
+    "hormone_depletion": {
+      "trigger_threshold": 0.1,
+      "synthesis_boost_multiplier": 3.0,
+      "recovery_duration_steps": 20
+    },
+    "system_overload": {
+      "trigger_threshold": 0.95,
+      "safety_reduction_rate": 0.1,
+      "cooldown_duration_steps": 10
+    },
+    "oscillation_instability": {
+      "stability_threshold": 0.3,
+      "damping_factor": 0.8,
+      "stabilization_duration_steps": 15
+    }
+  },
+  "validation_rules": {
+    "required_fields": [
+      "activation_level",
+      "hormone_concentrations",
+      "spiral_tension",
+      "release_rate"
+    ],
+    "data_integrity_checks": {
+      "hormone_concentration_positive": true,
+      "activation_in_bounds": true,
+      "temporal_consistency": true
+    }
+  },
+  "backup_and_recovery": {
+    "auto_backup_enabled": true,
+    "backup_interval_steps": 100,
+    "max_backup_files": 10,
+    "backup_directory": "./backups"
+  },
+  "research_metadata": {
+    "model_basis": "Neurohypophysis hormone regulation",
+    "key_references": [
+      "Brownstein et al. (1980) - Neurophysin synthesis",
+      "Gainer et al. (1977) - Magnocellular neurons",
+      "Russell et al. (2003) - Oxytocin dynamics"
+    ],
+    "model_assumptions": [
+      "Simplified two-hormone system",
+      "Linear synthesis rates",
+      "Homogeneous tissue properties",
+      "Steady-state approximations"
+    ],
+    "validation_experiments": [
+      "Osmotic challenge response",
+      "Electrical stimulation protocols",
+      "Pharmacological intervention studies"
+    ]
+  },
+  "extensions": {
+    "available_plugins": [
+      "advanced_visualization",
+      "ml_prediction_module",
+      "real_time_monitoring",
+      "comparative_analysis"
+    ],
+    "future_enhancements": [
+      "Multi-species comparative modeling",
+      "Disease state simulations",
+      "Drug interaction modeling",
+      "Circadian rhythm integration"
+    ]
+  }
+}
