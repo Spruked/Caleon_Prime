@@ -2,7 +2,7 @@
 Telemetry Module (ICS-V2 Compliant)
 Handles telemetry events and reporting for system observability.
 """
-from caleon_core_immutable import get_caleon_core_immutable
+from ..core_ref import get_caleon_core_immutable
 
 class Telemetry:
     def __init__(self):

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caleon</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><h1>Caleon</h1><a href="/admin">Admin</a></header>
+<main>
+  <div class="hero">
+    <canvas id="orb" width="1200" height="1200" aria-hidden="true" title="Poke me"></canvas>
+    <div class="state" id="status" role="status">Standing by</div>
+    <div class="dim">Press Talk and speak. When you pause she answers, then listens again. What you say is sent to NVIDIA as text.</div>
+  </div>
+  <div class="card gap">
+    <h2>Input</h2>
+    <textarea id="text" rows="3" maxlength="4000" placeholder="Type, or press Dictate and speak"></textarea>
+    <div class="row">
+      <button class="primary" id="send">Send</button>
+      <button id="dictate" aria-pressed="false">Dictate</button>
+      <button id="talk" aria-pressed="false">Talk</button>
+      <button id="readback">Read back</button>
+    </div>
+    <div class="row">
+      <label class="dim"><input type="checkbox" id="speakaloud" checked> Speak replies</label>
+      <label for="voice" class="dim">Voice</label><select id="voice"></select>
+    </div>
+    <div class="row">
+      <label for="speaker" class="dim">Your name</label><input id="speaker" maxlength="64" value="me">
+      <label class="dim">Audio file <input type="file" id="file" accept="audio/*"></label>
+    </div>
+    <div class="dim note"><b>Dictate</b> types your words into the box as you pause. <b>Talk</b> starts a conversation; press Stop to end it. <b>Read back</b> uses your computer's voice, not Caleon's.</div>
+  </div>
+  <div id="log"></div>
+</main>
+<script src="/static/common.js"></script><script src="/static/user.js"></script><script src="/static/orb.js"></script>
+</body></html>

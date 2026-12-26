@@ -9,7 +9,7 @@ import json
 import hashlib
 from datetime import datetime
 from .echo_logic_filter import apply_logic_filter
-from .epistemic_filter import apply_epistemic_overlay
+from epistemic_filter import apply_epistemic_overlay
 from .trace_router import route_trace
 
 def process_echo(payload: str, source: str = "user") -> dict:

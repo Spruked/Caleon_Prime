@@ -15,7 +15,7 @@ from datetime import datetime
 from typing import Dict, List
 
 # ICS-V2 imports
-from caleon_core_immutable import get_caleon_core_immutable
+from .core_ref import get_caleon_core_immutable
 from .modules.memory_vault import MemoryMatrix
 from .modules.telemetry import Telemetry
 from .modules.vault_logic import VaultLogic
@@ -102,7 +102,24 @@ class EchoRipple:
             analysis = philosopher(payload)
             reflections.append(analysis)
             await asyncio.sleep(0.010)
-        return self._finalize(reflections)
+        return self._finalize(reflections, payload)
+
+    def challenge(self, items: List[Dict], conclude) -> Dict:
+        """Recursive challenge: take away one piece of evidence per pass and see whether the conclusion holds.
+        At least 5 passes, at most 10. A conclusion that hangs on one unsure item is fragile."""
+        first = conclude(items)
+        passes, fragile = 0, []
+        for n in range(self.recursion_max):
+            if n >= max(self.recursion_min, len(items)):
+                break
+            passes += 1
+            if not items:
+                continue
+            gone = items[n % len(items)]
+            if conclude([i for i in items if i is not gone]) != first and gone["certainty"] < 0.7:
+                if gone["id"] not in fragile:
+                    fragile.append(gone["id"])
+        return {"passes": passes, "fragile": fragile}
 
     # ------------------------------------------------------
     # Deterministic Philosophical Analyses
@@ -122,9 +139,17 @@ class EchoRipple:
     # ------------------------------------------------------
     # Verdict Construction
     # ------------------------------------------------------
-    def _finalize(self, reflections: List[Dict]) -> Dict:
+    def _finalize(self, reflections: List[Dict], signal: Dict) -> Dict:
+        # Challenge what arrived: conflicts left open upstream, and drift from how sure she was before.
+        open_conflicts = list(signal.get("open", []))
+        prior = signal.get("prior_certainty")
+        drift = 0.0 if prior is None else round(abs(signal.get("certainty", prior) - prior), 3)
+        if drift > 0.2:
+            open_conflicts.append("my confidence has moved since you last asked")
         verdict = {
-            "status": "verified",
+            "status": "conflict" if open_conflicts else "verified",
+            "open": open_conflicts,
+            "certainty_drift": drift,
             "total_reflections": len(reflections),
             "philosophical_chain": [r["framework"] for r in reflections],
             "principles": [r["principle"] for r in reflections],

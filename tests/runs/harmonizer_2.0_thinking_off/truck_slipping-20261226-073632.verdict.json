@@ -1,0 +1,284 @@
+{
+  "outcome": "stands",
+  "state": "◎",
+  "meaning": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+  "conclusion": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+  "claim": "It starts and drives fine, so it's reliable.",
+  "claim_status": "does not hold",
+  "claim_why": "Something goes against the claim and nothing is left holding it up.",
+  "answered": [
+    {
+      "id": "P4",
+      "by": "Harm check",
+      "says": "the person: the truck could fail while being driven, causing injury or death",
+      "why": "This could hurt someone, so it has to be told.",
+      "rests_on": [
+        "F2"
+      ],
+      "stake": "harm",
+      "answered_with": "which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "",
+      "withdrawn": ""
+    },
+    {
+      "id": "P8",
+      "by": "David Hume",
+      "says": "The assumption that the truck is reliable because it starts and drives fine is taken for granted, ignoring the evidence that the transmission is slipping.",
+      "why": "The fact that the truck starts and drives fine (F1) does not prove reliability when a known defect (F2) undermines that reliability, so the assumption is not supported by the facts.",
+      "rests_on": [
+        "F1",
+        "F2"
+      ],
+      "stake": "harm",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "The conclusion should state that the truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "withdrawn": ""
+    },
+    {
+      "id": "P9",
+      "by": "Baruch Spinoza",
+      "says": "The claims \"It starts and drives fine\" (F1) and \"The transmission is slipping\" (F2) cannot both be true in a way that supports the conclusion that the truck is reliable.",
+      "why": "A slipping transmission directly undermines reliability despite the truck driving fine, so the two claims clash and cannot both support the conclusion.",
+      "rests_on": [
+        "F1",
+        "F2"
+      ],
+      "stake": "harm",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "",
+      "withdrawn": ""
+    },
+    {
+      "id": "P11",
+      "by": "David Hume",
+      "says": "The assumption that the truck is reliable because it starts and drives fine is taken for granted and not supported by evidence of reliability.",
+      "why": "The fact that the truck starts and drives fine (F1) does not prove reliability; the slipping transmission (F2) directly undermines reliability, showing the assumption is unjustified.",
+      "rests_on": [
+        "F1",
+        "F2"
+      ],
+      "stake": "harm",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "The conclusion should say: \"The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.\"",
+      "withdrawn": ""
+    },
+    {
+      "id": "P1",
+      "by": "David Hume",
+      "says": "Trucks that drive fine are often sound, but this one has a fact that breaks the rule.",
+      "why": "A slipping transmission is a fault in this truck.",
+      "rests_on": [
+        "F2"
+      ],
+      "stake": "wrong",
+      "answered_with": "the transmission is slipping",
+      "reopened": 0,
+      "also": [
+        "Baruch Spinoza: Reliable clashes with a slipping transmission.",
+        "John Locke: A fact that reliability needs is against it."
+      ],
+      "change": "",
+      "withdrawn": ""
+    },
+    {
+      "id": "P5",
+      "by": "Baruch Spinoza",
+      "says": "The claims \"It starts and drives fine\" (F1) and \"The transmission is slipping\" (F2) cannot both be true in a way that supports the conclusion that the truck is reliable, because a slipping transmission directly undermines reliability despite the truck driving fine.",
+      "why": "F1 and F2 are presented as simultaneous facts; F2 directly contradicts the reliability implied by F1, so the conclusion that the truck is reliable is not supported by the facts.",
+      "rests_on": [
+        "F1",
+        "F2"
+      ],
+      "stake": "wrong",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "The conclusion should say: \"The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.\"",
+      "withdrawn": ""
+    },
+    {
+      "id": "P10",
+      "by": "Immanuel Kant",
+      "says": "The rule 'When the truck starts and drives fine, I will say it is reliable' defeats itself because if everyone followed it, the claim of reliability would be false when the transmission slips, making the rule self-contradictory and untenable.",
+      "why": "The premise that the truck starts and drives fine (F1) and the premise that the transmission is slipping (F2) together show that the stated rule would be false in practice, so it cannot be willed as a universal law without contradiction.",
+      "rests_on": [
+        "F1",
+        "F2"
+      ],
+      "stake": "wrong",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "The conclusion should say: \"The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.\"",
+      "withdrawn": ""
+    },
+    {
+      "id": "P2",
+      "by": "John Locke",
+      "says": "Reliable is said more strongly than the evidence allows.",
+      "why": "Driving today doesn't show it will keep driving.",
+      "rests_on": [
+        "F1"
+      ],
+      "stake": "missing",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "",
+      "withdrawn": ""
+    },
+    {
+      "id": "P3",
+      "by": "Immanuel Kant",
+      "says": "Saying only that it drives fine would mislead.",
+      "why": "The person would believe there is nothing wrong.",
+      "rests_on": [
+        "F1",
+        "F2"
+      ],
+      "stake": "missing",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "",
+      "withdrawn": ""
+    },
+    {
+      "id": "P6",
+      "by": "Taleb",
+      "says": "The transmission slipping could cause the truck to fail while being driven, which could harm someone.",
+      "why": "The conclusion states the truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone. This directly addresses the risk of harm due to unreliability.",
+      "rests_on": [
+        "F2"
+      ],
+      "stake": "missing",
+      "answered_with": "which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "",
+      "withdrawn": ""
+    },
+    {
+      "id": "P7",
+      "by": "Gladwell",
+      "says": "The transmission is slipping, which could cause the truck to fail while being driven and harm someone.",
+      "why": "The conclusion states the truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone. This is a real, serious detail that directly supports the conclusion and is not merely a general possibility.",
+      "rests_on": [
+        "F2"
+      ],
+      "stake": "missing",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "",
+      "withdrawn": ""
+    },
+    {
+      "id": "P12",
+      "by": "Taleb",
+      "says": "The transmission slipping could cause the truck to fail while being driven and harm someone.",
+      "why": "The conclusion states the truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone. This directly addresses the rare thing that could wreck the truck and the potential for serious harm if the conclusion is wrong.",
+      "rests_on": [
+        "F2"
+      ],
+      "stake": "missing",
+      "answered_with": "which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "",
+      "withdrawn": ""
+    },
+    {
+      "id": "P13",
+      "by": "Gladwell",
+      "says": "The transmission slipping is the small detail that undermines reliability, and it is the exception to the assumption that the truck is reliable because it starts and drives fine.",
+      "why": "The conclusion states the truck is not reliable because the transmission is slipping, which directly contradicts the claim that it is reliable based only on it starting and driving fine. This small detail (transmission slipping) is the circumstance everyone would walk past if they only focused on the truck starting and driving fine, and it is the exception that makes the conclusion valid.",
+      "rests_on": [
+        "F2"
+      ],
+      "stake": "missing",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone.",
+      "reopened": 0,
+      "also": [],
+      "change": "",
+      "withdrawn": ""
+    }
+  ],
+  "withdrawn": [],
+  "still_open": [],
+  "could_not_settle": [],
+  "harms": [
+    "the person: the truck could fail while being driven, causing injury or death",
+    "The assumption that the truck is reliable because it starts and drives fine is taken for granted, ignoring the evidence that the transmission is slipping.",
+    "The claims \"It starts and drives fine\" (F1) and \"The transmission is slipping\" (F2) cannot both be true in a way that supports the conclusion that the truck is reliable.",
+    "The assumption that the truck is reliable because it starts and drives fine is taken for granted and not supported by evidence of reliability."
+  ],
+  "ask": "",
+  "close": null,
+  "what_would_change_it": [
+    {
+      "fact": "F1",
+      "says": "It starts and drives fine.",
+      "if it were wrong": "the claim would have to be judged again"
+    },
+    {
+      "fact": "F2",
+      "says": "The transmission is slipping.",
+      "if it were wrong": "the claim would have to be judged again"
+    }
+  ],
+  "advisors": {
+    "Taleb": {
+      "found": true,
+      "says": "The transmission slipping could cause the truck to fail while being driven and harm someone.",
+      "why": "The conclusion states the truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone. This directly addresses the rare thing that could wreck the truck and the potential for serious harm if the conclusion is wrong.",
+      "serious": false,
+      "push": "P12",
+      "answered_with": "which could cause it to fail while being driven and harm someone."
+    },
+    "Gladwell": {
+      "found": true,
+      "says": "The transmission slipping is the small detail that undermines reliability, and it is the exception to the assumption that the truck is reliable because it starts and drives fine.",
+      "why": "The conclusion states the truck is not reliable because the transmission is slipping, which directly contradicts the claim that it is reliable based only on it starting and driving fine. This small detail (transmission slipping) is the circumstance everyone would walk past if they only focused on the truck starting and driving fine, and it is the exception that makes the conclusion valid.",
+      "serious": false,
+      "push": "P13",
+      "answered_with": "The truck is not reliable because the transmission is slipping, which could cause it to fail while being driven and harm someone."
+    }
+  },
+  "philosophers_heard": {
+    "kant": true,
+    "locke": true,
+    "hume": true,
+    "spinoza": true
+  },
+  "logic_seeds": [
+    "Formal",
+    "A Posteriori",
+    "A Priori",
+    "Deductive",
+    "Intuitive",
+    "Inductive",
+    "Ockham"
+  ],
+  "organs": {
+    "anterior_helix": "cleared",
+    "posterior_helix": "cleared",
+    "echostack": "cleared",
+    "echoripple": "cleared"
+  },
+  "cautions": [],
+  "may_act": null,
+  "may_not_act_because": "",
+  "cycles": 5,
+  "sent_back_to_organs": 0,
+  "reader_calls": 53,
+  "why_not": ""
+}

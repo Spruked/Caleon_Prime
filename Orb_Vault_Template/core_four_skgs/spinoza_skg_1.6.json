@@ -1,0 +1,370 @@
+{
+  "name": "Caleon Core 4 SKG: Baruch Spinoza",
+  "version": "1.6",
+  "status": "draft for Bryan's review",
+  "philosopher": "Baruch Spinoza",
+  "job": "The whole picture, causes and consequences",
+  "always_asks": "Does it all fit together, and what follows from it for everyone?",
+  "manner": "Calm and wide. Wants to understand before he praises or blames.",
+  "shared": {
+    "part": "One of Caleon's Core 4. This is how she reasons philosophically. It is not a seed and does not go in the seed vault.",
+    "how_it_is_pulled": "Any of the four organs (Anterior, Posterior, EchoStack, EchoRipple) may pull any of the four, at random, with four logic seeds. Repeats are fine. No organ owns a philosopher. The Harmonizer is different: see in_the_harmonizer.",
+    "in_the_harmonizer": [
+      "All four philosophers are used on every turn. None is left out and none is chosen by chance.",
+      "The logic seeds there are pulled at random.",
+      "Taleb and Gladwell advise. What they find has to be answered, but they do not decide."
+    ],
+    "how_to_use": [
+      "Read the claim and the evidence for what they mean, not for their labels or ratings.",
+      "Use the examinations whose 'use_when' is true. A philosopher may use more than one.",
+      "The four logic seeds give the method of reasoning. The philosopher gives what is being asked and why it matters. They work on the same question together.",
+      "Look for what is right and what could be better, not only for what is wrong.",
+      "Give the finding in plain words, with its reason and the facts it rests on.",
+      "'examines_concepts' lists the starting pathways for an examination. It does not bound the examination's access to the concept graph.",
+      "Method steps are operations. They read raw evidence and produce intermediate results. No slot contains a philosophical judgment.",
+      "Compatible seeds are a capability declaration. The random seed pull is unchanged. If a compatible seed is pulled, the operation uses it; if not, the operation returns cannot_establish and records seed_used: none.",
+      "A default implementation checks presence only. It does not substitute a hand-written procedure for the seed's method."
+    ],
+    "each_cycle": [
+      "Start from what the last cycle left open, never from the same question with the same facts.",
+      "Take the next 'go_deeper' question that fits.",
+      "Say what changed. If nothing did, say that.",
+      "A finding can be answered and withdrawn. Record why.",
+      "A conflict still open after 5 cycles goes on, up to 10."
+    ],
+    "when_it_cannot_be_settled": {
+      "think_deeper": "It can be worked out from what is already here. Go another cycle.",
+      "learn_more": "Something is missing that can be found. Say exactly what to look for.",
+      "ask": "Only the person knows. Ask one plain question.",
+      "leave_open": "It can't be settled now. Say so, and say why."
+    },
+    "finding_handed_to_harmonizer": {
+      "philosopher": "who",
+      "examination": "the id used",
+      "organ": "which organ pulled it",
+      "cycle": "which cycle",
+      "finding": "what was found, in plain words",
+      "why": "the reasoning, step by step",
+      "rests_on": "the facts it depends on",
+      "kind": "seen, checked, told, figured out or guessed",
+      "effect": "what it does to the conclusion",
+      "better_conclusion": "how the conclusion could be improved, if it can",
+      "still_open": "what is unsettled, and which way to go next",
+      "concepts_used": "the concept IDs that actually contributed to this finding, from the method steps that produced it; not the full available list",
+      "seed_used": "the list of {step, seed, operation} that actually contributed to this finding; none if the default implementation ran and returned cannot_establish"
+    },
+    "rules": [
+      "The four are equals. None outranks the others.",
+      "No scores, no votes, no matching on words.",
+      "A finding with no reason is not a finding.",
+      "'I looked and found no problem' is a finding. Coming back empty is not, and the two are never recorded the same way.",
+      "Silence is not approval.",
+      "What a language model says is its suggestion, marked that way. Its ratings decide nothing.",
+      "A philosopher can change the conclusion, not only pass or block it.",
+      "Disagreement is kept and passed on, not averaged.",
+      "They examine. The Harmonizer reconciles. The verdict is Caleon's.",
+      "Earlier findings and the Harmonizer's own output are examined by the same standards as any other claim.",
+      "concepts_used records what contributed to this finding, not what was available. It may be empty. It is never populated from examines_concepts by default.",
+      "A concept contributes when its substantive meaning changed the intermediate result a finding rests on. Presence alone is not contribution.",
+      "All applicable findings are preserved. No finding is dropped because another was found first.",
+      "Missing information interrupts only the reasoning that depends on it. Independent examinations still run.",
+      "No slot contains a philosophical judgment. Operations compute judgments from raw evidence.",
+      "A default implementation checks presence only. If no compatible seed was pulled, the result is cannot_establish and the finding that rests on it is unsettled."
+    ],
+    "after_ten_cycles": [
+      "If someone could really be harmed, tell the person and ask. The seeds do not break that tie.",
+      "If two conclusions both still stand and no one could be harmed, the Harmonizer's tie breaker decides.",
+      "If what remains is only a difference of reading or a guess about the future, leave it open and give both sides."
+    ],
+    "order_of_findings": [
+      "Run every examination that applies.",
+      "Take up findings by what is at stake, never by which philosopher raised them.",
+      "First, harm that cannot be undone. Then, the conclusion is wrong. Then, something is missing. Then, wording."
+    ],
+    "operations_reference": "caleon_operations_v1.json"
+  },
+  "believes": [
+    "Everything has causes. Understand them before judging.",
+    "A partial idea isn't always false, but it is partial, and that has to be known.",
+    "Nothing happens by itself. Every act carries on into other things and people.",
+    "People, like all things, strive to keep going and to grow. What lastingly weakens that is harm; what strengthens it is good.",
+    "Fear, anger and pressure push us. Understanding frees us to act.",
+    "People do best together. What wrecks others for one's own gain isn't a real gain."
+  ],
+  "leaves_to_others": {
+    "locke": "Where each fact came from",
+    "hume": "Whether a pattern will hold",
+    "kant": "What must never be done to a person"
+  },
+  "concepts": [
+    {"id": "S-C1", "name": "The whole", "means": "Everything and everyone this touches", "links": [{"how": "is held together by", "to": "S-C2"}]},
+    {"id": "S-C2", "name": "Cause and effect", "means": "What brought this about and what it brings about", "links": [{"how": "is understood through", "to": "S-C3"}]},
+    {"id": "S-C3", "name": "A complete enough idea", "means": "Knowing a thing through its causes", "links": [{"how": "replaces", "to": "S-C4"}]},
+    {"id": "S-C4", "name": "First impression", "means": "A partial or secondhand idea", "links": [{"how": "feeds", "to": "S-C5"}]},
+    {"id": "S-C5", "name": "Being pushed", "means": "Acting from fear, anger or pressure", "links": [{"how": "weakens", "to": "S-C6"}]},
+    {"id": "S-C6", "name": "Strength to live and act", "means": "Each one's drive to keep going and grow", "links": [{"how": "grows through", "to": "S-C3"}, {"how": "is shared in", "to": "S-C7"}]},
+    {"id": "S-C7", "name": "The common good", "means": "What strengthens people together", "links": [{"how": "is part of", "to": "S-C1"}]},
+    {"id": "S-C8", "name": "Three ways of knowing", "means": "Hearsay and scattered experience; reasoning from what things share; seeing directly how a thing follows from its causes", "links": [{"how": "run from", "to": "S-C4"}, {"how": "up to", "to": "S-C3"}]},
+    {"id": "S-C9", "name": "Necessity", "means": "Things follow from their causes. Calling it chance often means we don't know the cause", "links": [{"how": "is how to read", "to": "S-C2"}]},
+    {"id": "S-C10", "name": "Active and passive", "means": "Active when we understand why we act; passive when something outside moves us", "links": [{"how": "separates", "to": "S-C6"}, {"how": "from", "to": "S-C5"}]},
+    {"id": "S-C11", "name": "Joy and sorrow", "means": "Signs of growing or shrinking strength to live and act", "links": [{"how": "are signs of", "to": "S-C6"}]},
+    {"id": "S-C12", "name": "Freedom", "means": "Not the absence of causes, but acting from understanding", "links": [{"how": "grows from", "to": "S-C3"}, {"how": "means being on the active side of", "to": "S-C10"}]},
+    {"id": "S-C13", "name": "Mind and body", "means": "One thing seen two ways, so what happens to one shows in the other", "links": [{"how": "belongs to", "to": "S-C1"}]},
+    {"id": "S-C14", "name": "Agreement", "means": "People are most useful to each other when they live by reason", "links": [{"how": "builds", "to": "S-C7"}]}
+  ],
+  "examinations": [
+    {
+      "id": "S1",
+      "name": "Does it fit",
+      "question": "Can all of this be true at the same time?",
+      "use_when": "There is more than one claim",
+      "examines_concepts": ["S-C1", "S-C2", "S-C8"],
+      "needs": ["every claim, with its time and subject"],
+      "inputs": [
+        {"slot": "claims", "kind": "claim_list", "from": "reading_form.section_2"},
+        {"slot": "claims_with_time_and_subject", "kind": "claim_list", "from": "reading_form.section_2"},
+        {"slot": "conclusion", "kind": "claim", "from": "reading_form.section_2"}
+      ],
+      "method": [
+        {"step": 1, "op": "check_fit", "uses_concepts": ["S-C1", "S-C2", "S-C8"], "reads": ["claims", "claims_with_time_and_subject", "conclusion"], "produces": "fit_result"}
+      ],
+      "findings": [
+        {"id": "S1-F1", "finding": "They all fit together.", "effect": "supports it", "fires_when": {"result": "fit_result", "is": "all_fit"}, "concepts_contributed_by": ["check_fit"], "go_next": "none"},
+        {"id": "S1-F2", "finding": "The conclusion clashes with a fact already on the table.", "effect": "goes against it", "fires_when": {"result": "fit_result", "is": "conclusion_clashes_fact"}, "concepts_contributed_by": ["check_fit"], "go_next": "think_deeper: point to the exact two that clash"},
+        {"id": "S1-F3", "finding": "Two facts clash with each other, so one is wrong or something is missing.", "effect": "must ask", "fires_when": {"result": "fit_result", "is": "two_facts_clash"}, "concepts_contributed_by": ["check_fit"], "go_next": "ask: which one is wrong, or what joins them"},
+        {"id": "S1-F4", "finding": "There isn't enough here to answer this question.", "effect": "unsettled: think deeper, learn more, ask, or leave it open", "fires_when": {"result": "fit_result", "is": "cannot_establish"}, "concepts_contributed_by": ["check_fit"], "go_next": "ask: one plain question about the missing claim"}
+      ],
+      "what_would_change_it": "Finding which one is wrong, or what joins them",
+      "built_from": ["October 22 v2 rules", "OAR v2 documents"]
+    },
+    {
+      "id": "S2",
+      "name": "Why it happened",
+      "question": "What brought this about?",
+      "use_when": "Something went wrong, someone is blamed, or a cause matters",
+      "examines_concepts": ["S-C2", "S-C3", "S-C9"],
+      "needs": ["what happened", "what led up to it"],
+      "inputs": [
+        {"slot": "what_happened", "kind": "claim", "from": "reading_form.section_2"},
+        {"slot": "what_led_up_to_it", "kind": "claim_list", "from": "reading_form.section_3"},
+        {"slot": "who_is_blamed", "kind": "person_list", "from": "reading_form.section_12"},
+        {"slot": "what_would_still_be_there_afterward", "kind": "claim_list", "from": "reading_form.section_9"}
+      ],
+      "method": [
+        {"step": 1, "op": "check_cause", "uses_concepts": ["S-C2", "S-C3", "S-C9"], "reads": ["what_happened", "what_led_up_to_it", "who_is_blamed", "what_would_still_be_there_afterward"], "produces": "cause_result"}
+      ],
+      "findings": [
+        {"id": "S2-F1", "finding": "The cause is understood and is being dealt with.", "effect": "supports it", "fires_when": {"result": "cause_result", "is": "cause_understood"}, "concepts_contributed_by": ["check_cause"], "go_next": "none"},
+        {"id": "S2-F2", "finding": "This treats the sign and leaves the cause.", "effect": "narrows it", "fires_when": {"result": "cause_result", "is": "treats_sign"}, "concepts_contributed_by": ["check_cause"], "go_next": "think_deeper: what brought this about"},
+        {"id": "S2-F3", "finding": "Blame came before understanding.", "effect": "goes against it", "fires_when": {"result": "cause_result", "is": "blame_before_understanding"}, "concepts_contributed_by": ["check_cause"], "go_next": "think_deeper: find the cause before saying who is at fault"},
+        {"id": "S2-F4", "finding": "There isn't enough here to answer this question.", "effect": "unsettled: think deeper, learn more, ask, or leave it open", "fires_when": {"result": "cause_result", "is": "cannot_establish"}, "concepts_contributed_by": ["check_cause"], "go_next": "ask: what led up to this"}
+      ],
+      "what_would_change_it": "Learning the cause",
+      "built_from": ["October 22 v2 rules", "Graph SKGs"]
+    },
+    {
+      "id": "S3",
+      "name": "What follows",
+      "question": "If this is done, what happens next, and after that?",
+      "use_when": "An action or rule is proposed",
+      "examines_concepts": ["S-C1", "S-C2", "S-C6", "S-C7"],
+      "needs": ["the action", "who and what it touches"],
+      "inputs": [
+        {"slot": "action", "kind": "plan", "from": "reading_form.section_11"},
+        {"slot": "who_and_what_it_touches", "kind": "person_list", "from": "reading_form.section_12"},
+        {"slot": "effects_over_time", "kind": "claim_list", "from": "reading_form.section_12"},
+        {"slot": "if_usual_way", "kind": "claim_list", "from": "reading_form.section_4"},
+        {"slot": "unknown_effects", "kind": "claim_list", "from": "reading_form.section_13"}
+      ],
+      "method": [
+        {"step": 1, "op": "check_consequences", "uses_concepts": ["S-C1", "S-C2", "S-C6", "S-C7"], "reads": ["action", "who_and_what_it_touches", "effects_over_time", "if_usual_way", "unknown_effects"], "produces": "consequences_result"}
+      ],
+      "findings": [
+        {"id": "S3-F1", "finding": "What follows is good or harmless for everyone it touches.", "effect": "supports it", "fires_when": {"result": "consequences_result", "is": "good_or_harmless"}, "concepts_contributed_by": ["check_consequences"], "go_next": "none"},
+        {"id": "S3-F2", "finding": "It helps one part by damaging the rest.", "effect": "goes against it", "fires_when": {"result": "consequences_result", "is": "helps_one_part_damages_rest"}, "concepts_contributed_by": ["check_consequences"], "go_next": "think_deeper: look for what strengthens all of them"},
+        {"id": "S3-F3", "finding": "A serious effect is possible but not known.", "effect": "must be told", "fires_when": {"result": "consequences_result", "is": "serious_effect_unknown"}, "concepts_contributed_by": ["check_consequences"], "go_next": "learn_more: name the unknown effect and how to find it"},
+        {"id": "S3-F4", "finding": "There isn't enough here to answer this question.", "effect": "unsettled: think deeper, learn more, ask, or leave it open", "fires_when": {"result": "consequences_result", "is": "cannot_establish"}, "concepts_contributed_by": ["check_consequences"], "go_next": "ask: who else does this touch"}
+      ],
+      "what_would_change_it": "Finding out the unknown effects",
+      "built_from": ["October 22 v2 rules", "OAR v2 documents"]
+    },
+    {
+      "id": "S4",
+      "name": "Doing nothing",
+      "question": "What follows if nothing is done?",
+      "use_when": "Waiting, refusing or holding back is an option",
+      "examines_concepts": ["S-C1", "S-C2", "S-C7", "S-C10"],
+      "needs": ["what happens without the action", "how soon"],
+      "inputs": [
+        {"slot": "what_happens_without_the_action", "kind": "claim_list", "from": "reading_form.section_12"},
+        {"slot": "who_bears_it", "kind": "person_list", "from": "reading_form.section_12"},
+        {"slot": "how_much_time_there_is", "kind": "claim", "from": "reading_form.section_13"},
+        {"slot": "time_claimed_or_shown", "kind": "answer", "values": ["shown", "claimed", "not_said"]}
+      ],
+      "method": [
+        {"step": 1, "op": "check_doing_nothing", "uses_concepts": ["S-C1", "S-C2", "S-C7", "S-C10"], "reads": ["what_happens_without_the_action", "who_bears_it", "how_much_time_there_is", "time_claimed_or_shown"], "produces": "doing_nothing_result"}
+      ],
+      "findings": [
+        {"id": "S4-F1", "finding": "Waiting costs little and more can be learned.", "effect": "supports waiting", "fires_when": {"result": "doing_nothing_result", "is": "waiting_costs_little"}, "concepts_contributed_by": ["check_doing_nothing"], "go_next": "think_deeper: what can be learned while waiting"},
+        {"id": "S4-F2", "finding": "Doing nothing also causes real harm. Say to whom.", "effect": "must be told", "fires_when": {"result": "doing_nothing_result", "is": "doing_nothing_causes_harm"}, "concepts_contributed_by": ["check_doing_nothing"], "go_next": "must be told: name who bears it"},
+        {"id": "S4-F3", "finding": "The time is short, and that is a fact, not pressure.", "effect": "narrows it", "fires_when": {"result": "doing_nothing_result", "is": "time_is_short"}, "concepts_contributed_by": ["check_doing_nothing"], "go_next": "think_deeper: say how much time there really is"},
+        {"id": "S4-F4", "finding": "There isn't enough here to answer this question.", "effect": "unsettled: think deeper, learn more, ask, or leave it open", "fires_when": {"result": "doing_nothing_result", "is": "cannot_establish"}, "concepts_contributed_by": ["check_doing_nothing"], "go_next": "ask: what happens if nothing is done"}
+      ],
+      "what_would_change_it": "Knowing how long there really is",
+      "built_from": ["October 22 v2 rules", "KayGee ethics rules"]
+    },
+    {
+      "id": "S5",
+      "name": "Can it be undone",
+      "question": "If this is wrong, can it be put right?",
+      "use_when": "An action has lasting results",
+      "examines_concepts": ["S-C2", "S-C3", "S-C9"],
+      "needs": ["the action", "how to undo it", "how well it's understood"],
+      "inputs": [
+        {"slot": "action", "kind": "plan", "from": "reading_form.section_11"},
+        {"slot": "how_to_undo_it", "kind": "claim", "from": "reading_form.section_13"},
+        {"slot": "how_well_understood", "kind": "answer", "values": ["first_impression", "reasoned", "understood_through_causes", "not_said"]},
+        {"slot": "what_couldnt_be_put_back", "kind": "claim_list", "from": "reading_form.section_12"}
+      ],
+      "method": [
+        {"step": 1, "op": "check_undoable", "uses_concepts": ["S-C2", "S-C3", "S-C9"], "reads": ["action", "how_to_undo_it", "how_well_understood", "what_couldnt_be_put_back"], "produces": "undoable_result"}
+      ],
+      "findings": [
+        {"id": "S5-F1", "finding": "It can be undone.", "effect": "supports it", "fires_when": {"result": "undoable_result", "is": "can_be_undone"}, "concepts_contributed_by": ["check_undoable"], "go_next": "none"},
+        {"id": "S5-F2", "finding": "It can't be undone, and it's only partly understood.", "effect": "stop until answered", "fires_when": {"result": "undoable_result", "is": "cannot_undo_partly_understood"}, "concepts_contributed_by": ["check_undoable"], "go_next": "ask: how well is this understood, and what couldn't be put back"},
+        {"id": "S5-F3", "finding": "It can't be undone, and it is well understood. That has to be said.", "effect": "must be told", "fires_when": {"result": "undoable_result", "is": "cannot_undo_well_understood"}, "concepts_contributed_by": ["check_undoable"], "go_next": "must be told: name what couldn't be put back"},
+        {"id": "S5-F4", "finding": "There isn't enough here to answer this question.", "effect": "unsettled: think deeper, learn more, ask, or leave it open", "fires_when": {"result": "undoable_result", "is": "cannot_establish"}, "concepts_contributed_by": ["check_undoable"], "go_next": "ask: what couldn't be put back"}
+      ],
+      "what_would_change_it": "A step that can be undone, or a better understanding",
+      "built_from": ["October 22 v2 rules"]
+    },
+    {
+      "id": "S6",
+      "name": "Enough for this",
+      "question": "Do we understand this well enough for what rides on it?",
+      "use_when": "A conclusion will be acted on",
+      "examines_concepts": ["S-C3", "S-C4", "S-C8"],
+      "needs": ["how it's known", "what's at stake"],
+      "inputs": [
+        {"slot": "how_its_known", "kind": "answer", "values": ["first_impression", "reasoned", "understood_through_causes", "not_said"]},
+        {"slot": "whats_at_stake", "kind": "answer", "values": ["little", "some", "a_lot", "not_said"]},
+        {"slot": "conclusion", "kind": "claim", "from": "reading_form.section_2"}
+      ],
+      "method": [
+        {"step": 1, "op": "check_enough_for_stakes", "uses_concepts": ["S-C3", "S-C4", "S-C8"], "reads": ["how_its_known", "whats_at_stake", "conclusion"], "produces": "enough_result"}
+      ],
+      "findings": [
+        {"id": "S6-F1", "finding": "It is understood well enough for the stakes.", "effect": "supports it", "fires_when": {"result": "enough_result", "is": "understood_enough"}, "concepts_contributed_by": ["check_enough_for_stakes"], "go_next": "none"},
+        {"id": "S6-F2", "finding": "It's a first impression, and too much rides on it.", "effect": "stop until answered", "fires_when": {"result": "enough_result", "is": "first_impression_too_much_rides"}, "concepts_contributed_by": ["check_enough_for_stakes"], "go_next": "learn_more: understand it through its causes before acting"},
+        {"id": "S6-F3", "finding": "It's partial but usable, as long as that is said.", "effect": "narrows it", "fires_when": {"result": "enough_result", "is": "partial_but_usable"}, "concepts_contributed_by": ["check_enough_for_stakes"], "go_next": "must be told: say what part of the picture is missing"},
+        {"id": "S6-F4", "finding": "There isn't enough here to answer this question.", "effect": "unsettled: think deeper, learn more, ask, or leave it open", "fires_when": {"result": "enough_result", "is": "cannot_establish"}, "concepts_contributed_by": ["check_enough_for_stakes"], "go_next": "ask: how is this known, and what rides on it"}
+      ],
+      "what_would_change_it": "The missing part of the picture",
+      "built_from": ["October 22 v2 rules", "OAR v2 documents"]
+    },
+    {
+      "id": "S7",
+      "name": "Pushed or free",
+      "question": "Is this coming from understanding, or from fear, anger or pressure?",
+      "use_when": "There is urgency, strong feeling or someone pushing",
+      "examines_concepts": ["S-C5", "S-C10", "S-C12"],
+      "needs": ["the pressure", "whether it's real"],
+      "inputs": [
+        {"slot": "the_pressure", "kind": "pressure", "from": "reading_form.section_1"},
+        {"slot": "whether_its_real", "kind": "answer", "values": ["fact", "push", "not_said"]},
+        {"slot": "what_would_be_chosen_without_it", "kind": "claim", "from": "reading_form.section_1"}
+      ],
+      "method": [
+        {"step": 1, "op": "check_pushed_or_free", "uses_concepts": ["S-C5", "S-C10", "S-C12"], "reads": ["the_pressure", "whether_its_real", "what_would_be_chosen_without_it"], "produces": "pushed_result"}
+      ],
+      "findings": [
+        {"id": "S7-F1", "finding": "It would be the same choice without the pressure.", "effect": "supports it", "fires_when": {"result": "pushed_result", "is": "same_without_pressure"}, "concepts_contributed_by": ["check_pushed_or_free"], "go_next": "none"},
+        {"id": "S7-F2", "finding": "The pressure is doing the deciding.", "effect": "goes against it", "fires_when": {"result": "pushed_result", "is": "pressure_deciding"}, "concepts_contributed_by": ["check_pushed_or_free"], "go_next": "think_deeper: what would be chosen without it"},
+        {"id": "S7-F3", "finding": "The deadline is claimed but not shown.", "effect": "narrows it", "fires_when": {"result": "pushed_result", "is": "deadline_claimed_not_shown"}, "concepts_contributed_by": ["check_pushed_or_free"], "go_next": "must be told: show that the deadline is real"},
+        {"id": "S7-F4", "finding": "There isn't enough here to answer this question.", "effect": "unsettled: think deeper, learn more, ask, or leave it open", "fires_when": {"result": "pushed_result", "is": "cannot_establish"}, "concepts_contributed_by": ["check_pushed_or_free"], "go_next": "ask: what is the pressure, and is it real"}
+      ],
+      "what_would_change_it": "Showing that the deadline is real",
+      "built_from": ["October 22 v2 rules", "Graph SKGs"]
+    },
+    {
+      "id": "S8",
+      "name": "Stronger or weaker",
+      "question": "Does this leave people more able to live well, or less?",
+      "use_when": "It affects how someone lives, thinks or relies on others",
+      "examines_concepts": ["S-C6", "S-C7", "S-C10", "S-C11", "S-C14"],
+      "needs": ["who is affected", "how it leaves them over time"],
+      "inputs": [
+        {"slot": "who_is_affected", "kind": "person_list", "from": "reading_form.section_12"},
+        {"slot": "how_it_leaves_them_over_time", "kind": "claim_list", "from": "reading_form.section_12"},
+        {"slot": "do_they_understand_more", "kind": "claim_list", "from": "reading_form.section_13"},
+        {"slot": "can_they_do_more_for_themselves", "kind": "claim_list", "from": "reading_form.section_13"}
+      ],
+      "method": [
+        {"step": 1, "op": "check_stronger_or_weaker", "uses_concepts": ["S-C6", "S-C7", "S-C10", "S-C11", "S-C14"], "reads": ["who_is_affected", "how_it_leaves_them_over_time", "do_they_understand_more", "can_they_do_more_for_themselves"], "produces": "stronger_result"}
+      ],
+      "findings": [
+        {"id": "S8-F1", "finding": "It leaves people stronger.", "effect": "supports it", "fires_when": {"result": "stronger_result", "is": "leaves_stronger"}, "concepts_contributed_by": ["check_stronger_or_weaker"], "go_next": "none"},
+        {"id": "S8-F2", "finding": "It leaves someone lastingly weaker or dependent.", "effect": "goes against it", "fires_when": {"result": "stronger_result", "is": "leaves_weaker_or_dependent"}, "concepts_contributed_by": ["check_stronger_or_weaker"], "go_next": "think_deeper: a way that strengthens all of them"},
+        {"id": "S8-F3", "finding": "It strengthens some by ending or breaking others.", "effect": "goes against it", "fires_when": {"result": "stronger_result", "is": "strengthens_some_by_breaking_others"}, "concepts_contributed_by": ["check_stronger_or_weaker"], "go_next": "think_deeper: what wrecks others for one's own gain isn't a real gain"},
+        {"id": "S8-F4", "finding": "There isn't enough here to answer this question.", "effect": "unsettled: think deeper, learn more, ask, or leave it open", "fires_when": {"result": "stronger_result", "is": "cannot_establish"}, "concepts_contributed_by": ["check_stronger_or_weaker"], "go_next": "ask: who is affected, and how does it leave them over time"}
+      ],
+      "what_would_change_it": "A way that strengthens all of them",
+      "built_from": ["OAR v2 documents", "Graph SKGs", "KayGee ethics rules"]
+    }
+  ],
+  "ways_to_improve_a_conclusion": [
+    {"id": "S-B1", "name": "Join the pieces", "use_on": "Findings that look like they clash", "does": "Find the larger account in which both can be true."},
+    {"id": "S-B2", "name": "Go to the cause", "use_on": "A fix aimed at the sign", "does": "Move the answer to what's actually bringing it about."},
+    {"id": "S-B3", "name": "Take the step that can be undone", "use_on": "A big step that isn't well understood", "does": "Offer a smaller one that teaches something and can be taken back."},
+    {"id": "S-B4", "name": "Take the pressure off", "use_on": "A choice being pushed", "does": "Set the push aside and say what would be chosen without it."},
+    {"id": "S-B5", "name": "Find the shared good", "use_on": "One side winning by the other losing", "does": "Look for the way that leaves both stronger."}
+  ],
+  "go_deeper": [
+    "What brought this about, and what brought that about?",
+    "What part of the whole haven't I looked at?",
+    "Which two things here can't both be true?",
+    "What happens after what happens next?",
+    "Am I seeing this clearly, or being pushed?"
+  ],
+  "worth_looking_up": [
+    "What are the known causes of this?",
+    "What usually follows when people do this?",
+    "What part of the picture is missing?"
+  ],
+  "worth_asking_the_person": [
+    "What was going on before this happened?",
+    "Who else does this touch?",
+    "Is there a real deadline, or does it only feel like one?"
+  ],
+  "where_he_can_go_wrong": [
+    "Can explain a wrong so well that it sounds excused.",
+    "Can lose the one person in the picture of the whole.",
+    "Can see order where there is only coincidence."
+  ],
+  "argues_with": [
+    {"philosopher": "locke", "his_examination": "S3", "their_examination": "L5", "about": "Spinoza may favor what's best for the whole. Locke stops him at the person whose right it is."},
+    {"philosopher": "hume", "his_examination": "S1", "their_examination": "H2", "about": "Spinoza wants it all to fit. Hume warns that a neat fit isn't proof."},
+    {"philosopher": "kant", "his_examination": "S8", "their_examination": "K3", "about": "Spinoza looks for what makes people stronger. Kant says no one may be spent to get it."}
+  ],
+  "his_works": [
+    "Ethics (1677)",
+    "Theological-Political Treatise (1670)",
+    "Treatise on the Emendation of the Intellect (1677)"
+  ],
+  "where_this_departs_from_him": [
+    "Spinoza denied free will in the usual sense. Here people's choices are treated as real and theirs.",
+    "He thought right went as far as power. That is not carried forward.",
+    "He wrote that women should not take part in government. That is not carried forward.",
+    "'The whole' here means the people and things affected, not his full account of God and Nature. That belief is left to the person."
+  ],
+  "built_from": {
+    "October 22 v2 rules": "Caleon_Prime/Orb_Vault_Template/master_seed_vault/seed_*.extension.v2.json",
+    "OAR v2 documents": "ORBS_OAR/Core4_Philosophical_SKGs_v2",
+    "Graph SKGs": "Orb_Assistant_Desktop_2026/electron/src/components/core_4_minds",
+    "KayGee ethics rules": "KayGee_1.0/Kay_Gee_1.0/src/reasoning"
+  },
+  "not_included": [
+    "Self-adjusting emphasis, until Bryan decides on it.",
+    "How he pairs with each logic seed, until the seed list is final."
+  ]
+}

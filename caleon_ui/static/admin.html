@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caleon admin</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><h1>Caleon &middot; Core</h1><a href="/">Back to Caleon</a></header>
+<main>
+  <form class="card" id="login">
+    <h2>Admin password</h2>
+    <div class="row"><input type="password" id="password" autocomplete="current-password" required><button class="primary">Sign in</button></div>
+    <div class="row dim">It is printed in the window where you started the server.</div>
+  </form>
+  <div class="row"><span id="error" class="bad" role="alert"></span></div>
+  <div id="panel" hidden>
+    <div class="row"><button id="refresh">Refresh</button><button id="signout">Sign out</button></div>
+    <div class="card"><h2>System</h2><div id="checks"></div></div>
+    <div class="card"><h2>Pipeline</h2><table><thead><tr><th>#</th><th>Stage</th><th>State</th></tr></thead><tbody id="stages"></tbody></table></div>
+    <div class="card"><h2>Attention rules</h2><table><thead><tr><th>Rule</th><th>Trigger words</th><th>Weight (0.1–2)</th></tr></thead><tbody id="attention"></tbody></table></div>
+    <div class="card"><h2>What she has learned</h2><div id="learned"></div></div>
+    <div class="card"><h2>Recent traces</h2><div id="traces"></div></div>
+  </div>
+</main>
+<script src="/static/common.js"></script><script src="/static/admin.js"></script>
+</body></html>

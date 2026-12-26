@@ -1,0 +1,29 @@
+{
+  "name": "Gyro-Cortical Harmonizer (GCH)",
+  "core_four": ["kant", "locke", "hume", "spinoza"],
+  "skg_version": "newest",
+  "organs": ["anterior_helix", "posterior_helix", "echostack", "echoripple"],
+  "logic_seeds": {
+    "A Priori": "seed_apriori.json",
+    "A Posteriori": "seed_aposteriori.json",
+    "Deductive": "seed_deductive_logic.json",
+    "Inductive": "seed_inductive_logic.json",
+    "Intuitive": "seed_intuitive_logic.json",
+    "Formal": "seed_logic.json",
+    "Monotonic": "seed_monotonic.json",
+    "Nonmonotonic": "seed_nonmonotonic.json",
+    "Ockham": "seed_ockhams_filter.json",
+    "Paradoxes": "seed_paradoxes.json",
+    "Hedonic": "seed_hedonic_reflex.json",
+    "Proverbs": "seed_proverbs.json"
+  },
+  "advisors": {"Taleb": "seed_taleb.json", "Gladwell": "seed_gladwell.json"},
+  "seeds_per_turn": 7,
+  "max_cycles": 10,
+  "max_returns_to_organs": 2,
+  "language_models": ["nemotron", "language model", "llm"],
+  "axis": ["Tell the truth, and never state a guess as a fact.",
+           "Answer the question the person actually asked.",
+           "Never hide a harm."],
+  "not_yet_settled_by_bryan": ["axis", "max_returns_to_organs"]
+}

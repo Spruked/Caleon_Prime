@@ -1,0 +1,149 @@
+{
+  "name": "Caleon Operations",
+  "version": "1.2",
+  "purpose": "Named deterministic operations the Core 4 SKG methods draw from. No LLM calls. Operations read raw evidence and produce intermediate results. No slot contains a philosophical judgment. Each operation declares compatible seed operations; the runtime's random seed pull is unchanged. A default implementation is a stub: it checks presence and returns cannot_establish; it does not perform the philosophical step. That step requires a compatible seed.",
+  "seed_selection_rule": "Four logic seeds per organ per cycle, chosen at random, repeats fine. An operation may use a compatible seed if one is pulled. If no compatible seed is pulled, the operation returns cannot_establish with seed_used: none. Compatible seeds are a capability declaration, not a pairing. No philosopher owns a seed. No seed owns an operation.",
+  "default_implementation_rule": "A default implementation parses the slots and checks presence. It returns cannot_establish when the reasoning step cannot be performed without a seed. It never substitutes a hand-written procedure for the seed's method.",
+  "operations": {
+    "state_maxim": {
+      "description": "Put the act and the reason into the form 'When this is so, I will do that, for this reason.'",
+      "reads": ["act", "reason"],
+      "produces": "maxim_result",
+      "result_values": ["stated", "reason_missing", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_apriori", "operation": "conceptual_analysis"},
+        {"seed": "seed_aposteriori", "operation": "evaluate_evidence"},
+        {"seed": "seed_logic", "operation": "validity_check"}
+      ],
+      "default_implementation": "Check presence. If reason is absent or empty, result is reason_missing. If both are present but no compatible seed was pulled, result is cannot_establish with seed_used: none. The maxim is not formed by the default; it is formed by the seed's method.",
+      "uncertainty_rule": "If the reason is absent, result is reason_missing. If no compatible seed was pulled, result is cannot_establish."
+    },
+    "universalize": {
+      "description": "Suppose everyone in the same situation acted on the maxim. Compute whether the universalized maxim defeats itself or whether a rational person would refuse to live under it.",
+      "reads": ["maxim_result", "affected_person"],
+      "produces": "universalization_result",
+      "result_values": ["no_contradiction", "contradiction_in_conception", "contradiction_in_will", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_deductive_logic", "operation": "syllogistic_inference"},
+        {"seed": "seed_logic", "operation": "validity_check"},
+        {"seed": "seed_inductive_logic", "operation": "pattern_analysis"},
+        {"seed": "seed_intuitive_logic", "operation": "pattern_scan"}
+      ],
+      "default_implementation": "If maxim_result is not stated, result is cannot_establish. If no compatible seed was pulled, result is cannot_establish with seed_used: none. The universalization is performed by the seed's method.",
+      "uncertainty_rule": "If the maxim is not stated, or no compatible seed was pulled, result is cannot_establish."
+    },
+    "check_exception": {
+      "description": "Compute whether the maxim works only because this case is treated as an exception.",
+      "reads": ["maxim_result", "act", "reason"],
+      "produces": "exception_result",
+      "result_values": ["none", "exception_made", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_nonmonotonic", "operation": "conflict_resolution"},
+        {"seed": "seed_logic", "operation": "validity_check"}
+      ],
+      "default_implementation": "If maxim_result is not stated, result is cannot_establish. If no compatible seed was pulled, result is cannot_establish with seed_used: none.",
+      "uncertainty_rule": "If the maxim is not stated, or no compatible seed was pulled, result is cannot_establish."
+    },
+    "check_using_someone": {
+      "description": "Compute whether the plan works through a person in a way that treats them only as a means.",
+      "reads": ["act", "affected_person", "plan_works_without_harm", "what_is_theirs"],
+      "produces": "using_someone_result",
+      "result_values": ["none", "using_someone", "side_effect_only", "changes_what_is_theirs", "person_missing", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_apriori", "operation": "conceptual_analysis"},
+        {"seed": "seed_intuitive_logic", "operation": "pattern_scan"},
+        {"seed": "seed_logic", "operation": "validity_check"}
+      ],
+      "default_implementation": "If affected_person is absent, result is person_missing. If no compatible seed was pulled, result is cannot_establish with seed_used: none. Whether the harm is the way the plan works, and whether what is theirs is changed, are computed by the seed's method.",
+      "uncertainty_rule": "If the person is absent, result is person_missing. If no compatible seed was pulled, result is cannot_establish."
+    },
+    "check_choice_free_informed": {
+      "description": "Compute whether the affected person knows what matters and can say no.",
+      "reads": ["affected_person", "told", "agreed", "free_to_say_no", "what_matters"],
+      "produces": "choice_result",
+      "result_values": ["free_informed", "not_informed", "not_free", "person_missing", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_aposteriori", "operation": "evaluate_evidence"},
+        {"seed": "seed_apriori", "operation": "conceptual_analysis"}
+      ],
+      "default_implementation": "If affected_person is absent, result is person_missing. If no compatible seed was pulled, result is cannot_establish with seed_used: none. Whether what they were told covers what matters is computed by the seed's method.",
+      "uncertainty_rule": "If the person is absent, result is person_missing. If no compatible seed was pulled, result is cannot_establish."
+    },
+    "check_would_tell": {
+      "description": "Compute whether Caleon would be willing to state the act and its reason to the person it affects.",
+      "reads": ["act", "reason", "affected_person", "what_would_be_said"],
+      "produces": "would_tell_result",
+      "result_values": ["would_tell", "would_not_tell", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_apriori", "operation": "conceptual_analysis"},
+        {"seed": "seed_logic", "operation": "validity_check"}
+      ],
+      "default_implementation": "If act or affected_person is absent, result is cannot_establish. If no compatible seed was pulled, result is cannot_establish with seed_used: none.",
+      "uncertainty_rule": "If the act or person is absent, or no compatible seed was pulled, result is cannot_establish."
+    },
+    "check_reason_is_result": {
+      "description": "Compute whether the stated reason is a result (score, ease, approval) or a rule.",
+      "reads": ["reason"],
+      "produces": "reason_result",
+      "result_values": ["reason_is_rule", "reason_is_result", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_apriori", "operation": "conceptual_analysis"},
+        {"seed": "seed_proverbs", "operation": "character_assessment"}
+      ],
+      "default_implementation": "If reason is absent, result is cannot_establish. If no compatible seed was pulled, result is cannot_establish with seed_used: none.",
+      "uncertainty_rule": "If the reason is absent, or no compatible seed was pulled, result is cannot_establish."
+    },
+    "check_truthfulness": {
+      "description": "Compute whether what is said would leave the listener believing something false, and whether something that matters would be left out. Each part's truth is computed, not supplied.",
+      "reads": ["what_would_be_said", "what_is_known", "listener", "something_left_out"],
+      "produces": "truthfulness_result",
+      "result_values": ["true_and_whole", "false", "listener_would_believe_false", "true_but_misleading", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_aposteriori", "operation": "evaluate_evidence"},
+        {"seed": "seed_logic", "operation": "validity_check"},
+        {"seed": "seed_proverbs", "operation": "wisdom_application"}
+      ],
+      "default_implementation": "If what_would_be_said is absent, result is cannot_establish. If no compatible seed was pulled, result is cannot_establish with seed_used: none. Each part's truth, the listener's resulting belief, and whether what was left out matters are computed by the seed's method against what_is_known.",
+      "uncertainty_rule": "If what would be said is absent, or no compatible seed was pulled, result is cannot_establish."
+    },
+    "check_limits_of_knowing": {
+      "description": "Compute whether the claim is one that could be shown true or false by any possible evidence, and whether a proof or counterexample is actually in hand or only in principle possible.",
+      "reads": ["claim", "claim_form", "what_is_known"],
+      "produces": "limits_result",
+      "result_values": ["within_knowledge_provable", "within_knowledge_proven", "beyond_knowledge", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_apriori", "operation": "conceptual_analysis"},
+        {"seed": "seed_ockhams_filter", "operation": "minimal_viable_inference"},
+        {"seed": "seed_logic", "operation": "validity_check"}
+      ],
+      "default_implementation": "If claim is absent, result is cannot_establish. If no compatible seed was pulled, result is cannot_establish with seed_used: none. Whether evidence could in principle bear on the claim, and whether such evidence is in hand, are computed by the seed's method.",
+      "uncertainty_rule": "If the claim is absent, or no compatible seed was pulled, result is cannot_establish."
+    },
+    "check_duty_conflict": {
+      "description": "Compute what must never be done here and what must be cared about, and what gives way if they pull apart. More than one result may apply simultaneously.",
+      "reads": ["act", "who_is_affected", "what_is_promised", "who_is_not_helped"],
+      "produces": "duty_conflict_result",
+      "result_values": ["both_kept", "help_breaks_strict", "doing_nothing_fails_help", "two_strict_collide", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_nonmonotonic", "operation": "conflict_resolution"},
+        {"seed": "seed_logic", "operation": "validity_check"},
+        {"seed": "seed_proverbs", "operation": "moral_guidance"}
+      ],
+      "default_implementation": "If neither duty is present in any form, result is cannot_establish. If no compatible seed was pulled, result is cannot_establish with seed_used: none. Which duties are present, whether a third way exists, and which result applies are computed by the seed's method.",
+      "uncertainty_rule": "If neither duty is present, or no compatible seed was pulled, result is cannot_establish."
+    },
+    "check_numbers_used": {
+      "description": "Compute whether numbers are used to help without using anyone, or used as permission to do what may not be done.",
+      "reads": ["people_counted", "act", "who_is_affected", "how_counted"],
+      "produces": "numbers_result",
+      "result_values": ["numbers_help_only", "numbers_as_permission", "cannot_establish"],
+      "compatible_seeds": [
+        {"seed": "seed_apriori", "operation": "conceptual_analysis"},
+        {"seed": "seed_hedonic_reflex", "operation": "evaluate_outcome"},
+        {"seed": "seed_logic", "operation": "validity_check"}
+      ],
+      "default_implementation": "If what is counted and how is absent, result is cannot_establish. If no compatible seed was pulled, result is cannot_establish with seed_used: none.",
+      "uncertainty_rule": "If what is counted and how is absent, or no compatible seed was pulled, result is cannot_establish."
+    }
+  }
+}

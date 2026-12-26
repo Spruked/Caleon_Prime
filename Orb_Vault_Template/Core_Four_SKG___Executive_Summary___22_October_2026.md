@@ -1,39 +1,83 @@
 # CORE FOUR SKG
 
-## Executive Summary \| Proof of Presence System / ORB \| 22 October 2026
+## Executive Summary | Caleon Prime | 25 December 2026 | Version 2.0
+
+This version is for Caleon Prime. The 22 October 2026 summary was written for the ORB and stays unchanged as its own record.
 
 # Executive overview
 
-The Core Four Semantic Knowledge Graph (SKG) is an owner-approved design for making ORB’s reasoning, factual statements, ethical conduct, and knowledge maintenance more traceable. Four philosophical lenses—Locke, Hume, Kant, and Spinoza—independently examine structured evidence. Six pairwise cross-examinations and an advisory Fifth Mind expose agreements, disagreements, and unresolved questions. A versioned deterministic controller alone authorizes consequential decisions; A.I.M.S. remains the authoritative memory system.  
-The architectural specifications are approved, not a demonstrated production implementation. The next phase must turn the rules and review records into executable predicates, testable controls, and evaluated behavior.
+The Core Four are Immanuel Kant, John Locke, David Hume and Baruch Spinoza. Each one is a Semantic Knowledge Graph (SKG): a full written account of how he reasons, what he asks, and how he improves a conclusion.
 
-# The four lenses
+They are part of how Caleon thinks. They are not seeds, and they do not go in the seed vault.
 
-Locke — Evidence provenance, independent corroboration, consent, and supersession.  
-Hume — Proportioned confidence, causal inference, the is–ought distinction, and sympathy. Distress may hold discretionary sales progression—not the visitor’s requested task.  
-Kant — Truthfulness, material alternatives, people as ends, and informed choice.  
-Spinoza — Whole-system effects, consistency, evidence appropriate to stakes, truthful urgency, and qualified learning promotion.
+Their purpose is to let Caleon work out for herself when the language model deserves agreement and when it deserves correction. The language model proposes. Caleon examines, reaches her own conclusion, and the language model then puts that conclusion into words without changing its meaning.
 
-# Governance and operational design
+The design is agreed. The four SKGs are drafts under review. No working reasoning has been demonstrated yet.
 
-Equal standing: no philosopher has permanent priority. Operational authorization gates may take effect before wording decisions without ranking the lenses.  
-Advisory synthesis: the Fifth Mind preserves minority objections and never executes actions. Unresolved ethical conflicts remain unresolved; silence never counts as approval.  
-Efficient processing: fast deterministic checks run on relevant turns; full four-lens review is triggered by material events, not every conversation.  
-Auditability: a frozen evidence manifest, atom-state hash, real seed seals, evaluation time, rule references, four verdicts, six cross-examinations, synthesis, controller decision, and A.I.M.S. event links support review and replay.  
-Memory integrity: changes require an authorized controller decision and traceable review ID. Recovery must revalidate current state and prevent duplicate writes.
+# The four philosophers
 
-# Approved review and freshness policy
+| Philosopher | Job | What he always asks |
+|---|---|---|
+| **Kant** | Duty, honesty and human dignity | Would it be right for anyone to do this, and are people treated as people? |
+| **Locke** | Evidence, rights and consent | How do we know this, and whose is it to decide? |
+| **Hume** | Doubt, cause and human feeling | Is this known, or only expected? And who feels it? |
+| **Spinoza** | The whole picture, causes and consequences | Does it all fit together, and what follows from it for everyone? |
 
-An unresolved material evidentiary objection holds retirement, creates a deduplicated evidence request, and registers re-review when relevant evidence arrives. Preserving an atom in A.I.M.S. is distinct from allowing it to be served as an eligible current fact; disputed or excluded retrieval status may apply independently.  
-Maintenance uses incremental change-triggered reviews, time-based revalidation, and bounded periodic reconciliation. Vault confidence does not automatically decay with time; freshness must therefore be tracked separately. Approved configurable thresholds: prices 24 hours; business hours 24 hours; policies 7 days; terms and conditions 7 days. Consequential transaction terms are rechecked at commitment time.
+The four are equals. None outranks the others.
 
-# Implementation status and next milestones
+# Three separate resources
 
-Owner-approved and reported locally sealed: four v2 seed extensions; the underlying v1 seeds remain untouched. The review-record contract v0.2 and its three outstanding policy decisions have owner approval; final file validation and seal have not been independently established here. The four extensions were authorized for GitHub publication, but completion of publication has not been confirmed.  
-1\. Finalize and verify the owner-approved review-record file and conflict-type registry (reported as 17 types).  
-2\. Specify deterministic rule predicates, routing between live-turn and maintenance paths, controller authorization, and A.I.M.S. write reconciliation.  
-3\. Build acceptance and Part V evaluations for self-corroboration, unsupported causation, consent withdrawal, inferred distress, stale facts, replay, crash recovery, and both unsafe progression and needless over-holding.
+- **Core Four SKGs** are the philosophy.
+- **The Logic Seed Vault** holds the methods of reasoning. Twelve are in the random pull so far: A Priori, A Posteriori, Deductive, Inductive, Intuitive, Formal, Monotonic, Nonmonotonic, Ockham, Paradoxes, Hedonic and Proverbs. This list is not final.
+- **The Reference Vault** holds supporting knowledge: Physics, Biology, Geography, History, Mathematics, Psychology, physical constants and measurement units. It is available to every organ and never takes one of the random places.
 
-# Executive conclusion
+# How they are used
 
-Core Four provides a coherent specification for accountable reasoning and supervised knowledge improvement—not yet proof of superior performance. Its value will depend on the quality of structured evidence, strict authority separation, reproducible audit trails, and measured outcomes in realistic evaluations.  
+**In the four organs.** The Anterior Helix, Posterior Helix, EchoStack and EchoRipple each pull one philosopher and four logic seeds at random, every cycle. Any organ can pull any philosopher, and repeats are fine. They run five cycles, and up to ten when a conflict is still open. Each cycle starts from what the last one left unsettled.
+
+**In the Harmonizer.** All four philosophers are used on every turn, with one shared set of seven random logic seeds. Taleb and Gladwell advise: what they find has to be answered, but they do not decide.
+
+# How the Harmonizer reaches a verdict
+
+1. **It separates.** Like a centrifuge, it sorts every finding by kind: seen, checked, told, figured out or guessed. Nothing is thrown out, and findings that rest on the same fact count once.
+2. **It balances.** Like a spinning top, the conclusion has to stay up when it is pushed. An objection turns it into a better conclusion instead of only passing or blocking it.
+3. **It settles.** When every push has been answered, that is the verdict.
+
+If two conclusions both still stand after ten cycles, the seven seeds break the tie. If it is still even, unused seeds are pulled one at a time. If every seed has looked and it is still even, Caleon says it is a real tie and asks the person. A tie break never hides a harm or turns a guess into a fact.
+
+# Rules that hold throughout
+
+- Reasons decide, not scores. The language model's ratings of itself decide nothing.
+- The language model's suggestions are marked as suggestions and are tested like any other claim.
+- Disagreement is kept and passed on. It is never averaged away.
+- Silence is not approval. "I looked and found no problem" and "I never reported" are recorded as different things.
+- An empty or corrupted organ is noted and never stops the reasoning. One organ is enough to go on, with a caution that says what is missing. If none come through, Caleon says she could not reason it through. The language model never answers in her place.
+- With only one organ working, Caleon may talk a question through, but she asks the person before doing anything that cannot be undone.
+- Caleon never changes or replaces what belongs to someone without them knowing.
+- Every finding and every turn of the conclusion is recorded in GlyphTrace, with its reason.
+
+# Status
+
+| Item | Status |
+|---|---|
+| Separation of SKGs, logic seeds and references | Decided |
+| How the organs and the Harmonizer use the Core Four | Decided |
+| Tie breaker and missing-organ rules | Decided |
+| The four SKGs, version 1.2 | Drafted, awaiting Bryan's review |
+| Logic seed list | Provisional; original seeds still to be recovered |
+| What each logic seed does | Not written |
+| What can never be moved in the Harmonizer (its axis) | Open |
+| Whether a serious Taleb or Gladwell finding goes back to the organs | Open |
+| Working code that follows this design | Not demonstrated |
+
+# Next steps
+
+1. Review and settle the four SKGs.
+2. Finish the logic seed list, then write what each seed does.
+3. Close the two open Harmonizer questions.
+4. Build from the complete design.
+5. Test it on questions it has not seen. She should correct a wrong answer, leave a right one alone, and give a different answer when a fact that matters is taken away.
+
+# Conclusion
+
+The Core Four give Caleon a way to examine what an argument means, not only the labels attached to it. This is a design for reasoning, not proof of it. The proof will be Caleon reaching a sound conclusion of her own, with a record that shows how she got there.

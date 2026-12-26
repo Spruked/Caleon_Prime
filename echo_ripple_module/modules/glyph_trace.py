@@ -2,7 +2,7 @@
 Glyph Trace Module (ICS-V2 Compliant)
 Implements glyph trace logic for auditability and traceability.
 """
-from caleon_core_immutable import get_caleon_core_immutable
+from ..core_ref import get_caleon_core_immutable
 
 class GlyphTrace:
     def __init__(self):

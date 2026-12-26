@@ -1,0 +1,41 @@
+:root{color-scheme:dark;--bg:#03060d;--glass:rgba(12,22,40,.62);--line:rgba(86,214,255,.22);--text:#e4f6ff;--dim:#7d9ab3;
+--cyan:#4fe3ff;--violet:#9d7bff;--warn:#ffc65c;--ok:#4dffb0;--bad:#ff5d7e;--mono:"Cascadia Code",Consolas,monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;color:var(--text);font:15px/1.55 "Segoe UI",system-ui,sans-serif;
+background:radial-gradient(900px 600px at 50% -10%,rgba(79,227,255,.14),transparent 70%),
+radial-gradient(700px 500px at 100% 100%,rgba(157,123,255,.14),transparent 70%),var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;opacity:.5;
+background-image:linear-gradient(rgba(79,227,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(79,227,255,.07) 1px,transparent 1px);
+background-size:44px 44px;mask-image:radial-gradient(circle at 50% 20%,#000,transparent 75%)}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 26px;border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+header h1{margin:0;font-size:17px;font-weight:600;letter-spacing:.55em;text-transform:uppercase;text-shadow:0 0 18px var(--cyan)}
+a{color:var(--cyan);text-decoration:none;font:12px var(--mono);letter-spacing:.2em;text-transform:uppercase}
+main{max-width:900px;margin:0 auto;padding:22px}
+.card{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:4px;padding:18px;margin-bottom:18px;
+backdrop-filter:blur(14px);box-shadow:0 0 34px rgba(79,227,255,.07),inset 0 0 40px rgba(79,227,255,.03)}
+.card::before,.card::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--cyan);pointer-events:none}
+.card::before{top:-1px;left:-1px;border-width:2px 0 0 2px}.card::after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
+h2{margin:0 0 12px;font:600 11px var(--mono);color:var(--cyan);letter-spacing:.3em;text-transform:uppercase}
+.hero{text-align:center}
+#orb{width:min(440px,94vw);height:auto;display:block;margin:-24px auto -16px;cursor:pointer}
+.state{font:12px var(--mono);letter-spacing:.35em;text-transform:uppercase;color:var(--cyan);min-height:1.6em}
+input,textarea,button,select{font:inherit;color:var(--text);background:rgba(3,10,22,.8);border:1px solid var(--line);border-radius:3px;padding:9px 12px}
+input:focus,textarea:focus,button:focus-visible{outline:none;border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan),0 0 18px rgba(79,227,255,.35)}
+textarea{width:100%;resize:vertical;font-size:16px}
+button{cursor:pointer;font:600 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;transition:box-shadow .2s,border-color .2s}
+button:hover:not(:disabled){border-color:var(--cyan);box-shadow:0 0 18px rgba(79,227,255,.35)}button:disabled{opacity:.4;cursor:default}
+button.primary{background:linear-gradient(100deg,var(--cyan),var(--violet));border:0;color:#02050b}
+button.live{border-color:var(--bad);color:var(--bad);box-shadow:0 0 20px rgba(255,93,126,.45)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.dim{color:var(--dim);font-size:13px}.warn{color:var(--warn)}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.said{font-size:18px}
+#log .card{animation:arrive .4s ease-out}
+@keyframes arrive{from{opacity:0;transform:translateY(-8px)}}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font:500 11px var(--mono);letter-spacing:.18em;text-transform:uppercase}
+tbody tr:hover{background:rgba(79,227,255,.05)}
+summary{cursor:pointer;padding:5px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px var(--mono);background:rgba(0,0,0,.45);border-left:2px solid var(--violet);padding:12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.gap{margin-top:18px}.note{margin-top:10px}
+audio{width:100%;margin-top:10px}

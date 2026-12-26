@@ -1,0 +1,1291 @@
+master_seed_vault/ (structure inside each file: keys and types, no values)
+├── logic_seeds/
+│   ├── seed_aposteriori.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── reasoning_type: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   └── a_posteriori_reasoning: string
+│   │   ├── entries: array[1] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── lineage: string
+│   │   │   ├── origin: string
+│   │   │   ├── period: string
+│   │   │   ├── source: string
+│   │   │   ├── source_id: string
+│   │   │   ├── reference_urls: array[2] of string
+│   │   │   ├── applications: array[7] of string
+│   │   │   ├── examples: array[3] of string
+│   │   │   ├── related_ids: array[3] of string
+│   │   │   ├── reflex_tier: string
+│   │   │   ├── certainty_level: string
+│   │   │   └── validation_methods: array[3] of string
+│   │   ├── learning_principles: array[5] of string
+│   │   ├── parameters: object
+│   │   │   ├── certainty_threshold: number
+│   │   │   ├── inference_method: string
+│   │   │   ├── evidence_requirement: string
+│   │   │   └── contradiction_handling: string
+│   │   ├── operations: object
+│   │   │   ├── evaluate_evidence: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── observations: string
+│   │   │   │   │   └── hypothesis: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── support_level: string
+│   │   │   │       └── confidence: string
+│   │   │   └── inductive_generalization: object
+│   │   │       ├── description: string
+│   │   │       ├── input: object
+│   │   │       │   ├── instances: string
+│   │   │       │   └── property: string
+│   │   │       └── output: object
+│   │   │           ├── generalization: string
+│   │   │           └── certainty: string
+│   │   ├── integration: object
+│   │   │   ├── compatible_modules: array[3] of string
+│   │   │   ├── input_sources: array[3] of string
+│   │   │   └── output_destinations: array[3] of string
+│   │   ├── performance_metrics: object
+│   │   │   ├── inference_speed: string
+│   │   │   ├── certainty_range: string
+│   │   │   ├── evidence_capacity: string
+│   │   │   └── revision_frequency: string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       ├── authorized_editors: array[1] of string
+│   │       └── hash: string
+│   ├── seed_apriori.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── reasoning_type: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   └── a_priori_reasoning: string
+│   │   ├── entries: array[1] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── lineage: string
+│   │   │   ├── origin: string
+│   │   │   ├── period: string
+│   │   │   ├── source: string
+│   │   │   ├── source_id: string
+│   │   │   ├── reference_urls: array[2] of string
+│   │   │   ├── applications: array[7] of string
+│   │   │   ├── examples: array[4] of string
+│   │   │   ├── related_ids: array[3] of string
+│   │   │   ├── reflex_tier: string
+│   │   │   ├── certainty_level: string
+│   │   │   └── validation_methods: array[3] of string
+│   │   ├── learning_principles: array[5] of string
+│   │   ├── parameters: object
+│   │   │   ├── certainty_threshold: number
+│   │   │   ├── inference_method: string
+│   │   │   ├── evidence_requirement: string
+│   │   │   └── contradiction_handling: string
+│   │   ├── operations: object
+│   │   │   ├── deductive_inference: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── premises: string
+│   │   │   │   │   └── rules: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── conclusion: string
+│   │   │   │       ├── certainty: string
+│   │   │   │       └── validity: string
+│   │   │   └── conceptual_analysis: object
+│   │   │       ├── description: string
+│   │   │       ├── input: object
+│   │   │       │   ├── concept: string
+│   │   │       │   └── context: string
+│   │   │       └── output: object
+│   │   │           ├── necessary_properties: string
+│   │   │           └── relations: string
+│   │   ├── integration: object
+│   │   │   ├── compatible_modules: array[3] of string
+│   │   │   ├── input_sources: array[3] of string
+│   │   │   └── output_destinations: array[3] of string
+│   │   ├── performance_metrics: object
+│   │   │   ├── inference_speed: string
+│   │   │   ├── certainty_range: string
+│   │   │   ├── concept_capacity: string
+│   │   │   └── revision_frequency: string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       ├── authorized_editors: array[1] of string
+│   │       └── hash: string
+│   ├── seed_deductive_logic.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── reasoning_type: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── deductive_reasoning: string
+│   │   │   ├── modus_ponens: string
+│   │   │   ├── modus_tollens: string
+│   │   │   └── syllogism: string
+│   │   ├── entries: array[4] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── source_id: string
+│   │   │   ├── reference_urls: array[1] of string
+│   │   │   ├── examples: array[1] of string
+│   │   │   ├── related_ids: array[3] of string
+│   │   │   └── value: object
+│   │   │       ├── form: string
+│   │   │       ├── premises: array[2] of string
+│   │   │       ├── conclusion: string
+│   │   │       └── certainty: number
+│   │   ├── learning_principles: array[5] of string
+│   │   ├── parameters: object
+│   │   │   ├── certainty_threshold: number
+│   │   │   ├── inference_speed: string
+│   │   │   ├── rule_priority: array[3] of string
+│   │   │   └── contradiction_handling: string
+│   │   ├── logic_framework: object
+│   │   │   ├── method: string
+│   │   │   ├── approach: string
+│   │   │   ├── output_type: string
+│   │   │   └── characteristics: array[4] of string
+│   │   ├── rule_sets: object
+│   │   │   ├── logical_necessity: array[2] of object
+│   │   │   │   ├── premise: array[2] of string
+│   │   │   │   ├── conclusion: string
+│   │   │   │   ├── certainty: number
+│   │   │   │   └── type: string
+│   │   │   └── empirical_rules: array[1] of object
+│   │   │       ├── premise: array[2] of string
+│   │   │       ├── conclusion: string
+│   │   │       ├── certainty: number
+│   │   │       └── type: string
+│   │   ├── operations: object
+│   │   │   ├── apply_rules: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── premises: string
+│   │   │   │   │   └── context: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── conclusions: string
+│   │   │   │       ├── certainty: string
+│   │   │   │       └── rule_used: string
+│   │   │   ├── check_validity: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   └── argument: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── valid: string
+│   │   │   │       ├── fallacy_detected: string
+│   │   │   │       └── certainty: string
+│   │   │   └── syllogistic_inference: object
+│   │   │       ├── description: string
+│   │   │       ├── input: object
+│   │   │       │   ├── major_premise: string
+│   │   │       │   └── minor_premise: string
+│   │   │       └── output: object
+│   │   │           ├── conclusion: string
+│   │   │           ├── valid: string
+│   │   │           └── mood: string
+│   │   ├── integration: object
+│   │   │   ├── compatible_modules: array[3] of string
+│   │   │   ├── input_sources: array[3] of string
+│   │   │   └── output_destinations: array[3] of string
+│   │   ├── performance_metrics: object
+│   │   │   ├── inference_speed: string
+│   │   │   ├── certainty_target: number
+│   │   │   ├── rule_capacity: number
+│   │   │   └── contradiction_resolution: string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       ├── authorized_editors: array[1] of string
+│   │       └── hash: string
+│   ├── seed_gladwell.json  (object)
+│   │   ├── vault_name: string
+│   │   ├── author: string
+│   │   ├── source: string
+│   │   ├── core_concepts: array[5] of object
+│   │   │   ├── term: string
+│   │   │   └── definition: string
+│   │   ├── learning_principles: array[3] of string
+│   │   ├── access_control: object
+│   │   │   ├── mutable: boolean
+│   │   │   └── authorized_editor: string
+│   │   ├── version: string
+│   │   ├── created_at: string
+│   │   └── updated_at: string
+│   ├── seed_hedonic_reflex.json  (object)
+│   │   ├── vault_name: string
+│   │   └── core_concepts: array[1] of object
+│   │       ├── term: string
+│   │       ├── definition: string
+│   │       ├── lineage: string
+│   │       ├── origin: string
+│   │       ├── period: string
+│   │       ├── legacy_status: string
+│   │       ├── tier: string
+│   │       ├── audit_trail: object
+│   │       │   ├── calculus_applied: boolean
+│   │       │   ├── utility_score_logged: boolean
+│   │       │   ├── purity_fecundity_ratio: string
+│   │       │   └── telemetry_guard_compliant: boolean
+│   │       ├── integration: object
+│   │       │   ├── scenario_bank_link: string
+│   │       │   ├── glyph_tag: string
+│   │       │   └── reflex_trigger: object
+│   │       │       ├── type: string
+│   │       │       ├── thresholds: object
+│   │       │       │   ├── extent: string
+│   │       │       │   ├── intensity: string
+│   │       │       │   └── certainty: string
+│   │       │       └── escalation: string
+│   │       ├── founder_signature: string
+│   │       ├── status: string
+│   │       └── timestamp: string
+│   ├── seed_inductive_logic.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── reasoning_type: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── inductive_reasoning: string
+│   │   │   ├── pattern_recognition: string
+│   │   │   ├── generalization: string
+│   │   │   └── confidence_scoring: string
+│   │   ├── entries: array[4] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── source_id: string
+│   │   │   ├── reference_urls: array[1] of string
+│   │   │   ├── examples: array[2] of string
+│   │   │   ├── related_ids: array[2] of string
+│   │   │   └── value: object
+│   │   │       ├── methods: array[3] of string
+│   │   │       └── thresholds: object
+│   │   │           ├── minimum_observations: number
+│   │   │           └── confidence_threshold: number
+│   │   ├── learning_principles: array[5] of string
+│   │   ├── parameters: object
+│   │   │   ├── pattern_threshold: number
+│   │   │   ├── confidence_decay: number
+│   │   │   ├── max_observations: number
+│   │   │   └── certainty_levels: object
+│   │   │       ├── high: object
+│   │   │       │   ├── confidence: number
+│   │   │       │   └── observations: number
+│   │   │       ├── medium: object
+│   │   │       │   ├── confidence: number
+│   │   │       │   └── observations: number
+│   │   │       └── low: object
+│   │   │           ├── confidence: number
+│   │   │           └── observations: number
+│   │   ├── logic_framework: object
+│   │   │   ├── method: string
+│   │   │   ├── approach: string
+│   │   │   ├── output_type: string
+│   │   │   └── characteristics: array[3] of string
+│   │   ├── operations: object
+│   │   │   ├── observe: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── event: string
+│   │   │   │   │   └── context: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── status: string
+│   │   │   │       ├── current_count: string
+│   │   │   │       └── patterns_updated: string
+│   │   │   ├── express_induction: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   └── confidence_threshold: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── insights: string
+│   │   │   │       ├── summary: string
+│   │   │   │       └── certainty_distribution: string
+│   │   │   ├── pattern_analysis: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── observation_set: string
+│   │   │   │   │   └── analysis_type: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── patterns: string
+│   │   │   │       ├── correlations: string
+│   │   │   │       └── confidence_scores: string
+│   │   │   └── generalization_update: object
+│   │   │       ├── description: string
+│   │   │       ├── input: object
+│   │   │       │   ├── generalization: string
+│   │   │       │   └── new_observation: string
+│   │   │       └── output: object
+│   │   │           ├── updated_confidence: string
+│   │   │           └── stability_assessment: string
+│   │   ├── integration: object
+│   │   │   ├── compatible_modules: array[3] of string
+│   │   │   ├── input_sources: array[4] of string
+│   │   │   └── output_destinations: array[3] of string
+│   │   ├── performance_metrics: object
+│   │   │   ├── pattern_detection_accuracy: string
+│   │   │   ├── generalization_speed: string
+│   │   │   ├── confidence_calibration: string
+│   │   │   ├── false_positive_rate: string
+│   │   │   └── temporal_adaptability: string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       ├── authorized_editors: array[1] of string
+│   │       └── hash: string
+│   ├── seed_intuitive_logic.json  (object)
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── immutable: boolean
+│   │   ├── author: string
+│   │   ├── created: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── reasoning_type: string
+│   │   ├── description: string
+│   │   ├── parameters: object
+│   │   │   ├── pattern_sensitivity: number
+│   │   │   ├── confidence_threshold: number
+│   │   │   ├── processing_speed: string
+│   │   │   ├── holistic_weighting: number
+│   │   │   └── experience_factor: number
+│   │   ├── logic_framework: object
+│   │   │   ├── method: string
+│   │   │   ├── approach: string
+│   │   │   ├── output_type: string
+│   │   │   └── characteristics: array[4] of string
+│   │   ├── pattern_templates: object
+│   │   │   └── recognition_patterns: array[3] of object
+│   │   │       ├── name: string
+│   │   │       ├── description: string
+│   │   │       ├── confidence_boost: number
+│   │   │       └── speed: string
+│   │   ├── operations: object
+│   │   │   ├── pattern_scan: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── situation: string
+│   │   │   │   │   └── context: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── pattern_matches: string
+│   │   │   │       ├── confidence: string
+│   │   │   │       └── insight: string
+│   │   │   ├── gut_feel_analysis: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   └── input_data: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── assessment: string
+│   │   │   │       ├── confidence: string
+│   │   │   │       └── certainty_level: string
+│   │   │   └── integrity_hash: string
+│   │   ├── confidence_calibration: object
+│   │   │   ├── high_confidence: object
+│   │   │   │   ├── threshold: number
+│   │   │   │   └── action: string
+│   │   │   ├── medium_confidence: object
+│   │   │   │   ├── threshold: number
+│   │   │   │   └── action: string
+│   │   │   └── low_confidence: object
+│   │   │       ├── threshold: number
+│   │   │       └── action: string
+│   │   ├── integration: object
+│   │   │   ├── compatible_modules: array[3] of string
+│   │   │   ├── input_sources: array[3] of string
+│   │   │   └── output_destinations: array[3] of string
+│   │   ├── performance_metrics: object
+│   │   │   ├── processing_speed: string
+│   │   │   ├── pattern_recall: number
+│   │   │   ├── false_positive_rate: number
+│   │   │   └── holistic_accuracy: number
+│   │   ├── docker_config: object
+│   │   │   ├── container_name: string
+│   │   │   ├── network: string
+│   │   │   ├── port: number
+│   │   │   ├── volumes: array[1] of string
+│   │   │   └── environment_vars: array[2] of string
+│   │   └── integrity_hash: string
+│   ├── seed_logic.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── conjunction: string
+│   │   │   ├── disjunction: string
+│   │   │   ├── negation: string
+│   │   │   ├── modus_ponens: string
+│   │   │   └── syllogism: string
+│   │   ├── entries: array[5] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── symbol: string
+│   │   │   ├── definition: string
+│   │   │   ├── value: object
+│   │   │   │   ├── truth_table: array[4] of object
+│   │   │   │   │   ├── inputs: array[2] of boolean
+│   │   │   │   │   └── output: boolean
+│   │   │   │   └── properties: array[3] of string
+│   │   │   ├── source_id: string
+│   │   │   ├── reference_urls: array[1] of string
+│   │   │   ├── examples: array[2] of string
+│   │   │   └── related_ids: array[3] of string
+│   │   ├── learning_principles: array[5] of string
+│   │   ├── parameters: object
+│   │   │   ├── logic_type: string
+│   │   │   ├── valuation: string
+│   │   │   ├── operators: array[5] of string
+│   │   │   └── inference_rules: array[3] of string
+│   │   ├── operations: object
+│   │   │   ├── truth_table_evaluation: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── expression: string
+│   │   │   │   │   └── variables: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── truth_table: string
+│   │   │   │       └── tautology: string
+│   │   │   ├── validity_check: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── premises: string
+│   │   │   │   │   └── conclusion: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── valid: string
+│   │   │   │       └── counterexample: string
+│   │   │   └── logical_inference: object
+│   │   │       ├── description: string
+│   │   │       ├── input: object
+│   │   │       │   ├── premises: string
+│   │   │       │   └── rules: string
+│   │   │       └── output: object
+│   │   │           ├── conclusions: string
+│   │   │           └── certainty: string
+│   │   ├── integration: object
+│   │   │   ├── compatible_modules: array[3] of string
+│   │   │   ├── input_sources: array[3] of string
+│   │   │   └── output_destinations: array[3] of string
+│   │   ├── performance_metrics: object
+│   │   │   ├── expression_complexity: string
+│   │   │   ├── inference_speed: string
+│   │   │   ├── correctness: string
+│   │   │   └── expressiveness: string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       ├── authorized_editors: array[1] of string
+│   │       └── hash: string
+│   ├── seed_monotonic.json  (object)
+│   │   ├── vault_name: string
+│   │   ├── author: string
+│   │   ├── source: string
+│   │   ├── core_concepts: array[3] of object
+│   │   │   ├── term: string
+│   │   │   └── definition: string
+│   │   ├── learning_principles: array[3] of string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       └── authorized_editor: string
+│   ├── seed_nonmonotonic.json  (object)
+│   │   ├── vault_name: string
+│   │   ├── author: string
+│   │   ├── source: string
+│   │   ├── core_concepts: array[5] of object
+│   │   │   ├── term: string
+│   │   │   └── definition: string
+│   │   ├── learning_principles: array[3] of string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       └── authorized_editor: string
+│   ├── seed_ockhams_filter.json  (object)
+│   │   ├── vault_id: string
+│   │   ├── source: string
+│   │   ├── added_by: string
+│   │   ├── timestamp: string
+│   │   ├── version: string
+│   │   ├── axioms: array[3] of object
+│   │   │   ├── phrase: string
+│   │   │   ├── weight: number
+│   │   │   └── explanation: string
+│   │   └── paradoxes: array[10] of object
+│   │       ├── trigger: string
+│   │       ├── bonus: number
+│   │       └── explanation: string
+│   ├── seed_paradoxes.json  (object)
+│   │   ├── vault_id: string
+│   │   ├── logic_type: string
+│   │   ├── source: string
+│   │   ├── era: string
+│   │   ├── core_principles: object
+│   │   │   ├── liar_paradox: object
+│   │   │   │   ├── statement: string
+│   │   │   │   ├── explanation: string
+│   │   │   │   ├── examples: array[3] of string
+│   │   │   │   └── applications: array[3] of string
+│   │   │   ├── russells_paradox: object
+│   │   │   │   ├── statement: string
+│   │   │   │   ├── explanation: string
+│   │   │   │   ├── examples: array[3] of string
+│   │   │   │   └── applications: array[3] of string
+│   │   │   ├── zenos_paradoxes: object
+│   │   │   │   ├── statement: string
+│   │   │   │   ├── explanation: string
+│   │   │   │   ├── examples: array[3] of string
+│   │   │   │   └── applications: array[3] of string
+│   │   │   ├── sorites_paradox: object
+│   │   │   │   ├── statement: string
+│   │   │   │   ├── explanation: string
+│   │   │   │   ├── examples: array[3] of string
+│   │   │   │   └── applications: array[3] of string
+│   │   │   ├── ship_of_theseus: object
+│   │   │   │   ├── statement: string
+│   │   │   │   ├── explanation: string
+│   │   │   │   ├── examples: array[3] of string
+│   │   │   │   └── applications: array[3] of string
+│   │   │   ├── grandfather_paradox: object
+│   │   │   │   ├── statement: string
+│   │   │   │   ├── explanation: string
+│   │   │   │   ├── examples: array[3] of string
+│   │   │   │   └── applications: array[3] of string
+│   │   │   ├── fermiparadox: object
+│   │   │   │   ├── statement: string
+│   │   │   │   ├── explanation: string
+│   │   │   │   ├── examples: array[3] of string
+│   │   │   │   └── applications: array[3] of string
+│   │   │   ├── prisoners_dilemma: object
+│   │   │   │   ├── statement: string
+│   │   │   │   ├── explanation: string
+│   │   │   │   ├── examples: array[3] of string
+│   │   │   │   └── applications: array[3] of string
+│   │   │   ├── omniscience_paradox: object
+│   │   │   │   ├── statement: string
+│   │   │   │   ├── explanation: string
+│   │   │   │   ├── examples: array[3] of string
+│   │   │   │   └── applications: array[3] of string
+│   │   │   └── unexpected_hanging: object
+│   │   │       ├── statement: string
+│   │   │       ├── explanation: string
+│   │   │       ├── examples: array[3] of string
+│   │   │       └── applications: array[3] of string
+│   │   ├── categories: object
+│   │   │   ├── logical: array[3] of string
+│   │   │   ├── temporal: array[3] of string
+│   │   │   ├── identity: array[2] of string
+│   │   │   ├── existential: array[2] of string
+│   │   │   └── social: array[1] of string
+│   │   ├── resolutions: object
+│   │   │   ├── avoid_self_reference: string
+│   │   │   ├── accept_incompleteness: string
+│   │   │   ├── embrace_vagueness: string
+│   │   │   └── contextual_solutions: string
+│   │   ├── validation: object
+│   │   │   ├── internal_checksum: string
+│   │   │   ├── self_verifying: boolean
+│   │   │   └── philosophical_accuracy: string
+│   │   └── usage_notes: string
+│   └── seed_proverbs.json  (object)
+│       ├── $schema: string
+│       ├── vault_name: string
+│       ├── vault_id: string
+│       ├── version: string
+│       ├── category: string
+│       ├── type: string
+│       ├── license: string
+│       ├── generated: string
+│       ├── compatibility: string
+│       ├── description: string
+│       ├── author: string
+│       ├── source: string
+│       ├── reasoning_type: string
+│       ├── immutable: boolean
+│       ├── index: object
+│       │   ├── wisdom: string
+│       │   ├── integrity: string
+│       │   ├── diligence: string
+│       │   ├── speech: string
+│       │   └── justice: string
+│       ├── entries: array[5] of object
+│       │   ├── id: string
+│       │   ├── term: string
+│       │   ├── type: string
+│       │   ├── definition: string
+│       │   ├── source_id: string
+│       │   ├── reference_urls: array[1] of string
+│       │   ├── examples: array[2] of string
+│       │   └── related_ids: array[2] of string
+│       ├── learning_principles: array[5] of string
+│       ├── parameters: object
+│       │   ├── ethical_framework: string
+│       │   ├── teaching_method: string
+│       │   ├── application_scope: string
+│       │   └── moral_authority: string
+│       ├── operations: object
+│       │   ├── wisdom_application: object
+│       │   │   ├── description: string
+│       │   │   ├── input: object
+│       │   │   │   ├── situation: string
+│       │   │   │   └── context: string
+│       │   │   └── output: object
+│       │   │       ├── relevant_proverbs: string
+│       │   │       └── application_guidance: string
+│       │   ├── character_assessment: object
+│       │   │   ├── description: string
+│       │   │   ├── input: object
+│       │   │   │   ├── actions: string
+│       │   │   │   └── principles: string
+│       │   │   └── output: object
+│       │   │       ├── assessment: string
+│       │   │       └── improvement_suggestions: string
+│       │   └── moral_guidance: object
+│       │       ├── description: string
+│       │       ├── input: object
+│       │       │   ├── dilemma: string
+│       │       │   └── stakeholders: string
+│       │       └── output: object
+│       │           ├── guidance: string
+│       │           └── supporting_proverbs: string
+│       ├── integration: object
+│       │   ├── compatible_modules: array[3] of string
+│       │   ├── input_sources: array[3] of string
+│       │   └── output_destinations: array[3] of string
+│       ├── performance_metrics: object
+│       │   ├── wisdom_depth: string
+│       │   ├── moral_clarity: string
+│       │   ├── application_breadth: string
+│       │   └── transformative_power: string
+│       └── access_control: object
+│           ├── mutable: boolean
+│           ├── curator: string
+│           ├── authorized_editors: array[1] of string
+│           └── hash: string
+├── master_index,json  (object)
+│   ├── version: string
+│   ├── query_map: object
+│   │   ├── by_type: array[15] of string
+│   │   └── by_category: array[7] of string
+│   └── vaults: array[7] of object
+│       ├── name: string
+│       ├── file: string
+│       ├── hash: string
+│       ├── category: string
+│       ├── entry_count: number
+│       └── size_kb: number
+├── refernence_only_seed/
+│   ├── measurement_units  (object)
+│   │   ├── $schema: string
+│   │   ├── n: string
+│   │   ├── c: string
+│   │   ├── v: string
+│   │   ├── l: string
+│   │   ├── g: string
+│   │   ├── k: string
+│   │   ├── idx: object
+│   │   │   ├── meter: string
+│   │   │   ├── kilogram: string
+│   │   │   ├── second: string
+│   │   │   ├── ampere: string
+│   │   │   ├── kelvin: string
+│   │   │   ├── mole: string
+│   │   │   ├── candela: string
+│   │   │   ├── centimeter: string
+│   │   │   ├── gram: string
+│   │   │   └── hour: string
+│   │   ├── e: array[10] of object
+│   │   │   ├── i: string
+│   │   │   ├── t: string
+│   │   │   ├── y: string
+│   │   │   ├── s: string
+│   │   │   ├── v: number
+│   │   │   ├── u: string
+│   │   │   ├── r: string
+│   │   │   └── l: array[2] of string
+│   │   └── a: object
+│   │       ├── m: boolean
+│   │       ├── c: string
+│   │       └── h: string
+│   ├── query_speed_of_light.json  [not valid JSON: Expecting value: line 1 column 1 (char 0)]
+│   ├── seed.physics.v0.9.0.json  [not valid JSON: Expecting property name enclosed in double quotes: line 5 column 24 (char 145)]
+│   ├── seed_biology.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── homo_sapiens: string
+│   │   │   ├── evolution: string
+│   │   │   ├── cell_theory: string
+│   │   │   ├── photosynthesis: string
+│   │   │   └── dna: string
+│   │   ├── entries: array[5] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── value: object
+│   │   │   │   ├── rank: string
+│   │   │   │   ├── parent_taxon: string
+│   │   │   │   ├── scientific_name: string
+│   │   │   │   ├── common_name: string
+│   │   │   │   └── characteristics: array[4] of string
+│   │   │   ├── source_id: string
+│   │   │   ├── reference_urls: array[2] of string
+│   │   │   ├── related_ids: array[2] of string
+│   │   │   ├── examples: array[3] of string
+│   │   │   └── symbol: string
+│   │   ├── learning_principles: array[5] of string
+│   │   ├── parameters: object
+│   │   │   ├── study_level: string
+│   │   │   ├── focus_areas: array[4] of string
+│   │   │   └── methodology: string
+│   │   ├── operations: object
+│   │   │   ├── taxonomic_classification: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── organism: string
+│   │   │   │   │   └── characteristics: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── classification: string
+│   │   │   │       └── confidence: string
+│   │   │   └── evolutionary_analysis: object
+│   │   │       ├── description: string
+│   │   │       ├── input: object
+│   │   │       │   ├── species: string
+│   │   │       │   └── traits: string
+│   │   │       └── output: object
+│   │   │           ├── relationships: string
+│   │   │           └── mechanisms: string
+│   │   ├── integration: object
+│   │   │   ├── compatible_modules: array[3] of string
+│   │   │   ├── input_sources: array[3] of string
+│   │   │   └── output_destinations: array[3] of string
+│   │   ├── performance_metrics: object
+│   │   │   ├── classification_accuracy: string
+│   │   │   ├── evolutionary_modeling: string
+│   │   │   ├── data_integration: string
+│   │   │   └── predictive_power: string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       ├── authorized_editors: array[1] of string
+│   │       └── hash: string
+│   ├── seed_geography.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── france: string
+│   │   │   ├── spatial_relations: string
+│   │   │   ├── physical_geography: string
+│   │   │   ├── human_geography: string
+│   │   │   └── cartography: string
+│   │   ├── entries: array[5] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── value: object
+│   │   │   │   ├── iso_alpha_2: string
+│   │   │   │   ├── iso_alpha_3: string
+│   │   │   │   ├── capital: string
+│   │   │   │   ├── coordinates: array[2] of number
+│   │   │   │   ├── area_km2: number
+│   │   │   │   ├── population: number
+│   │   │   │   ├── continent: string
+│   │   │   │   └── region: string
+│   │   │   ├── source_id: string
+│   │   │   ├── reference_urls: array[2] of string
+│   │   │   ├── related_ids: array[2] of string
+│   │   │   └── examples: array[2] of string
+│   │   ├── learning_principles: array[5] of string
+│   │   ├── parameters: object
+│   │   │   ├── spatial_scale: string
+│   │   │   ├── analysis_methods: array[3] of string
+│   │   │   └── integration_level: string
+│   │   ├── operations: object
+│   │   │   ├── spatial_analysis: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── features: string
+│   │   │   │   │   └── relationship_type: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── patterns: string
+│   │   │   │       └── relationships: string
+│   │   │   ├── location_query: object
+│   │   │   │   ├── description: string
+│   │   │   │   ├── input: object
+│   │   │   │   │   ├── criteria: string
+│   │   │   │   │   └── search_area: string
+│   │   │   │   └── output: object
+│   │   │   │       ├── matches: string
+│   │   │   │       └── relevance_scores: string
+│   │   │   └── map_generation: object
+│   │   │       ├── description: string
+│   │   │       ├── input: object
+│   │   │       │   ├── data: string
+│   │   │       │   ├── projection: string
+│   │   │       │   └── theme: string
+│   │   │       └── output: object
+│   │   │           ├── map_specification: string
+│   │   │           └── visualization_data: string
+│   │   ├── integration: object
+│   │   │   ├── compatible_modules: array[3] of string
+│   │   │   ├── input_sources: array[3] of string
+│   │   │   └── output_destinations: array[3] of string
+│   │   ├── performance_metrics: object
+│   │   │   ├── spatial_accuracy: string
+│   │   │   ├── coverage_completeness: string
+│   │   │   ├── temporal_relevance: string
+│   │   │   └── integration_depth: string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       ├── authorized_editors: array[1] of string
+│   │       └── hash: string
+│   ├── seed_taleb.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_id: string
+│   │   ├── vault_name: string
+│   │   ├── version: string
+│   │   ├── load_order: number
+│   │   ├── monotonic: boolean
+│   │   ├── author: string
+│   │   ├── source_year: number
+│   │   ├── description: string
+│   │   ├── core_concepts: array[3] of object
+│   │   │   ├── term: string
+│   │   │   ├── definition: string
+│   │   │   ├── monotonic: boolean
+│   │   │   └── scope: string
+│   │   └── principles: array[4] of string
+│   ├── SeedVault-Physics-Constants-1.1.0.json  (object)
+│   │   ├── $schema: string
+│   │   ├── n: string
+│   │   ├── c: string
+│   │   ├── v: string
+│   │   ├── l: string
+│   │   ├── g: string
+│   │   ├── k: string
+│   │   ├── idx: object
+│   │   │   ├── speed_of_light: string
+│   │   │   ├── planck_constant: string
+│   │   │   ├── gravitational_constant: string
+│   │   │   ├── boltzmann_constant: string
+│   │   │   ├── avogadro_constant: string
+│   │   │   ├── elementary_charge: string
+│   │   │   ├── fine_structure_constant: string
+│   │   │   ├── vacuum_permittivity: string
+│   │   │   ├── vacuum_permeability: string
+│   │   │   └── bohr_radius: string
+│   │   ├── e: array[10] of object
+│   │   │   ├── i: string
+│   │   │   ├── t: string
+│   │   │   ├── y: string
+│   │   │   ├── s: string
+│   │   │   ├── v: number
+│   │   │   ├── u: string
+│   │   │   ├── r: string
+│   │   │   └── l: array[1] of string
+│   │   └── a: object
+│   │       ├── m: boolean
+│   │       ├── c: string
+│   │       └── h: string
+│   ├── seedvault-schema-core-v1.1.0.json  [not valid JSON: Expecting value: line 1 column 1 (char 0)]
+│   ├── SeedVault-Units-Measurement-1.0.0.json  (object)
+│   │   ├── id: string
+│   │   ├── term: string
+│   │   ├── type: string
+│   │   ├── value: number
+│   │   ├── units: string
+│   │   ├── source_id: string
+│   │   ├── reference_urls: array[1] of string
+│   │   └── related_ids: array[2] of string
+│   ├── seedvault-units-measurements-1.1.0.json  (object)
+│   │   ├── $schema: string
+│   │   ├── n: string
+│   │   ├── c: string
+│   │   ├── v: string
+│   │   ├── l: string
+│   │   ├── g: string
+│   │   ├── k: string
+│   │   ├── idx: object
+│   │   │   ├── meter: string
+│   │   │   ├── kilogram: string
+│   │   │   ├── second: string
+│   │   │   ├── ampere: string
+│   │   │   ├── kelvin: string
+│   │   │   ├── mole: string
+│   │   │   ├── candela: string
+│   │   │   ├── centimeter: string
+│   │   │   ├── gram: string
+│   │   │   └── hour: string
+│   │   ├── e: array[10] of object
+│   │   │   ├── i: string
+│   │   │   ├── t: string
+│   │   │   ├── y: string
+│   │   │   ├── s: string
+│   │   │   ├── v: number
+│   │   │   ├── u: string
+│   │   │   ├── r: string
+│   │   │   └── l: array[2] of string
+│   │   └── a: object
+│   │       ├── m: boolean
+│   │       ├── c: string
+│   │       └── h: string
+│   ├── vault_biology_reference.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── cell_structure: string
+│   │   │   ├── dna_replication: string
+│   │   │   ├── animal_kingdoms: string
+│   │   │   ├── evolution_theory: string
+│   │   │   ├── photosynthesis: string
+│   │   │   └── cellular_respiration: string
+│   │   ├── entries: array[6] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── value: object
+│   │   │   │   ├── cell_types: array[2] of string
+│   │   │   │   ├── organelles: object
+│   │   │   │   │   ├── nucleus: string
+│   │   │   │   │   ├── mitochondria: string
+│   │   │   │   │   ├── ribosomes: string
+│   │   │   │   │   ├── endoplasmic_reticulum: string
+│   │   │   │   │   ├── golgi_apparatus: string
+│   │   │   │   │   ├── lysosomes: string
+│   │   │   │   │   └── vacuoles: string
+│   │   │   │   └── cell_membrane: string
+│   │   │   ├── examples: array[3] of string
+│   │   │   └── related_ids: array[2] of string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       └── hash: string
+│   ├── vault_geo_reference.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── world_countries: string
+│   │   │   ├── coordinate_systems: string
+│   │   │   ├── major_landmarks: string
+│   │   │   ├── continents_oceans: string
+│   │   │   ├── climate_zones: string
+│   │   │   └── spatial_concepts: string
+│   │   ├── entries: array[6] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── value: object
+│   │   │   │   ├── continents: object
+│   │   │   │   │   ├── africa: array[5] of string
+│   │   │   │   │   ├── asia: array[5] of string
+│   │   │   │   │   ├── europe: array[5] of string
+│   │   │   │   │   ├── north_america: array[5] of string
+│   │   │   │   │   ├── south_america: array[5] of string
+│   │   │   │   │   └── oceania: array[3] of string
+│   │   │   │   └── largest_countries: array[5] of object
+│   │   │   │       ├── name: string
+│   │   │   │       ├── area_km2: number
+│   │   │   │       └── continent: string
+│   │   │   ├── examples: array[3] of string
+│   │   │   └── related_ids: array[2] of string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       └── hash: string
+│   ├── vault_history_reference.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── ancient_civilizations: string
+│   │   │   ├── world_wars: string
+│   │   │   ├── industrial_revolution: string
+│   │   │   ├── civil_rights_movement: string
+│   │   │   ├── scientific_revolution: string
+│   │   │   └── historical_methodology: string
+│   │   ├── entries: array[6] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── value: object
+│   │   │   │   ├── mesopotamia: object
+│   │   │   │   │   ├── location: string
+│   │   │   │   │   ├── time_period: string
+│   │   │   │   │   ├── achievements: array[4] of string
+│   │   │   │   │   └── key_figures: array[3] of string
+│   │   │   │   ├── ancient_egypt: object
+│   │   │   │   │   ├── location: string
+│   │   │   │   │   ├── time_period: string
+│   │   │   │   │   ├── achievements: array[4] of string
+│   │   │   │   │   └── key_figures: array[3] of string
+│   │   │   │   ├── ancient_greece: object
+│   │   │   │   │   ├── location: string
+│   │   │   │   │   ├── time_period: string
+│   │   │   │   │   ├── achievements: array[4] of string
+│   │   │   │   │   └── key_figures: array[4] of string
+│   │   │   │   ├── ancient_rome: object
+│   │   │   │   │   ├── location: string
+│   │   │   │   │   ├── time_period: string
+│   │   │   │   │   ├── achievements: array[4] of string
+│   │   │   │   │   └── key_figures: array[3] of string
+│   │   │   │   ├── ancient_china: object
+│   │   │   │   │   ├── location: string
+│   │   │   │   │   ├── time_period: string
+│   │   │   │   │   ├── achievements: array[5] of string
+│   │   │   │   │   └── key_figures: array[3] of string
+│   │   │   │   └── maya_civilization: object
+│   │   │   │       ├── location: string
+│   │   │   │       ├── time_period: string
+│   │   │   │       ├── achievements: array[4] of string
+│   │   │   │       └── key_figures: array[1] of string
+│   │   │   ├── examples: array[4] of string
+│   │   │   └── related_ids: array[1] of string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       └── hash: string
+│   ├── vault_math_reference.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── algebra_basics: string
+│   │   │   ├── geometry_fundamentals: string
+│   │   │   ├── calculus_concepts: string
+│   │   │   ├── logic_principles: string
+│   │   │   ├── arithmetic_operations: string
+│   │   │   └── probability_basics: string
+│   │   ├── entries: array[6] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── value: object
+│   │   │   │   ├── operations: array[4] of string
+│   │   │   │   ├── concepts: array[4] of string
+│   │   │   │   └── formulas: object
+│   │   │   │       ├── quadratic_formula: string
+│   │   │   │       ├── slope_formula: string
+│   │   │   │       └── distance_formula: string
+│   │   │   ├── examples: array[3] of string
+│   │   │   └── related_ids: array[2] of string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       └── hash: string
+│   ├── vault_physics_reference.json  (object)
+│   │   ├── $schema: string
+│   │   ├── vault_name: string
+│   │   ├── vault_id: string
+│   │   ├── version: string
+│   │   ├── category: string
+│   │   ├── type: string
+│   │   ├── license: string
+│   │   ├── generated: string
+│   │   ├── compatibility: string
+│   │   ├── description: string
+│   │   ├── author: string
+│   │   ├── immutable: boolean
+│   │   ├── index: object
+│   │   │   ├── newton_laws: string
+│   │   │   ├── energy_concepts: string
+│   │   │   ├── thermodynamics: string
+│   │   │   ├── electricity_basics: string
+│   │   │   ├── waves_light: string
+│   │   │   └── nuclear_physics: string
+│   │   ├── entries: array[6] of object
+│   │   │   ├── id: string
+│   │   │   ├── term: string
+│   │   │   ├── type: string
+│   │   │   ├── definition: string
+│   │   │   ├── value: object
+│   │   │   │   ├── first_law: object
+│   │   │   │   │   ├── statement: string
+│   │   │   │   │   ├── also_known_as: string
+│   │   │   │   │   └── equation: string
+│   │   │   │   ├── second_law: object
+│   │   │   │   │   ├── statement: string
+│   │   │   │   │   ├── equation: string
+│   │   │   │   │   └── units: string
+│   │   │   │   └── third_law: object
+│   │   │   │       ├── statement: string
+│   │   │   │       ├── equation: string
+│   │   │   │       └── examples: array[2] of string
+│   │   │   ├── examples: array[3] of string
+│   │   │   └── related_ids: array[1] of string
+│   │   └── access_control: object
+│   │       ├── mutable: boolean
+│   │       ├── curator: string
+│   │       └── hash: string
+│   └── vault_psych_reference.json  (object)
+│       ├── $schema: string
+│       ├── vault_name: string
+│       ├── vault_id: string
+│       ├── version: string
+│       ├── category: string
+│       ├── type: string
+│       ├── license: string
+│       ├── generated: string
+│       ├── compatibility: string
+│       ├── description: string
+│       ├── author: string
+│       ├── immutable: boolean
+│       ├── index: object
+│       │   ├── cognitive_theory: string
+│       │   ├── learning_theory: string
+│       │   ├── memory_systems: string
+│       │   ├── personality_theory: string
+│       │   ├── developmental_stages: string
+│       │   └── social_psychology: string
+│       ├── entries: array[6] of object
+│       │   ├── id: string
+│       │   ├── term: string
+│       │   ├── type: string
+│       │   ├── definition: string
+│       │   ├── value: object
+│       │   │   ├── key_concepts: object
+│       │   │   │   ├── information_processing: string
+│       │   │   │   ├── schema: string
+│       │   │   │   ├── cognitive_dissonance: string
+│       │   │   │   ├── confirmation_bias: string
+│       │   │   │   └── availability_heuristic: string
+│       │   │   ├── cognitive_processes: object
+│       │   │   │   ├── attention: string
+│       │   │   │   ├── perception: string
+│       │   │   │   ├── memory: string
+│       │   │   │   ├── thinking: string
+│       │   │   │   └── problem_solving: string
+│       │   │   └── key_theorists: object
+│       │   │       ├── jean_piaget: string
+│       │   │       ├── lev_vygotsky: string
+│       │   │       ├── noam_chomsky: string
+│       │   │       └── daniel_kahneman: string
+│       │   ├── examples: array[3] of string
+│       │   └── related_ids: array[2] of string
+│       └── access_control: object
+│           ├── mutable: boolean
+│           ├── curator: string
+│           └── hash: string
+└── seed.index.json  (array[5])
+    ├── name: string
+    ├── hash: string
+    ├── entries: number
+    └── size: number
